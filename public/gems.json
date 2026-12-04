@@ -1,216 +1,174 @@
 {
-  "last_mined": "2026-12-03T14:32:00.818Z",
-  "count": 16,
+  "last_mined": "2026-12-04T12:58:51.789Z",
+  "count": 15,
   "gems": [
     {
-      "name": "markdown-preview",
-      "full_name": "pluk-inc/markdown-preview",
-      "description": "A simple Markdown viewer for reading .md files",
-      "url": "https://github.com/pluk-inc/markdown-preview",
-      "stars": 3000,
-      "forks_count": 155,
-      "open_issues_count": 17,
-      "language": "Odin",
-      "gem_score": 42.24,
-      "momentum_trend": 2.56,
-      "recent_commits": 64,
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "description": "No description available.",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars": 20194,
+      "forks_count": 2906,
+      "open_issues_count": 218,
+      "language": "Python",
+      "gem_score": 33.49,
+      "momentum_trend": 0.4,
+      "recent_commits": 27,
       "merged_prs_count": 50,
-      "topics": [
-        "macos",
-        "markdown"
-      ],
+      "topics": [],
       "activity": [
-        13,
-        17,
-        45,
-        64
+        105,
+        78,
+        21,
+        27
       ],
-      "good_first_issues_url": "https://github.com/pluk-inc/markdown-preview/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/andrewyng/openworker/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T14:00:37Z",
+      "pushed_at": "2026-12-04T06:07:15Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": {
-        "tag": "v0.0.76",
-        "published_at": "2026-11-28T08:13:42Z"
-      },
-      "featured": false,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
-    },
-    {
-      "name": "Claude-BugHunter",
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars": 33977,
-      "forks_count": 3345,
-      "open_issues_count": 9,
-      "language": "Python",
-      "gem_score": 31.88,
-      "momentum_trend": 1.75,
-      "recent_commits": 64,
-      "merged_prs_count": 49,
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security"
-      ],
-      "activity": [
-        7,
-        76,
-        27,
-        64
-      ],
-      "good_first_issues_url": "https://github.com/elementalsouls/Claude-BugHunter/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T08:56:13Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v2.1",
-        "published_at": "2026-06-05T16:15:13Z"
+        "tag": "v0.3.1",
+        "published_at": "2026-10-05T21:12:52Z"
       },
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
-    },
-    {
-      "name": "last30days-skill",
-      "full_name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 79996,
-      "forks_count": 7360,
-      "open_issues_count": 8,
-      "language": "Python",
-      "gem_score": 25.95,
-      "momentum_trend": 1.25,
-      "recent_commits": 84,
-      "merged_prs_count": 50,
-      "topics": [
-        "reddit",
-        "twitter",
-        "polymarket"
-      ],
-      "activity": [
-        35,
-        96,
-        71,
-        84
-      ],
-      "good_first_issues_url": "https://github.com/mvanhorn/last30days-skill/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T06:41:32Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v4.9.0",
-        "published_at": "2026-12-02T15:27:16Z"
-      },
-      "featured": true,
-      "maintenance_score": 15,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
       "name": "plugins",
       "full_name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": 21272,
-      "forks_count": 2522,
+      "stars": 21524,
+      "forks_count": 2584,
       "open_issues_count": 155,
       "language": "TypeScript",
-      "gem_score": 25.2,
-      "momentum_trend": 0.66,
-      "recent_commits": 25,
+      "gem_score": 26.14,
+      "momentum_trend": 1,
+      "recent_commits": 38,
       "merged_prs_count": 50,
       "topics": [],
       "activity": [
-        30,
-        47,
-        37,
-        25
+        34,
+        51,
+        29,
+        38
       ],
       "good_first_issues_url": "https://github.com/cursor/plugins/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T02:41:49Z",
+      "pushed_at": "2026-12-04T11:29:23Z",
       "is_hype": false,
       "latest_release": null,
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
-      "name": "openvino",
-      "full_name": "openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "stars": 13686,
-      "forks_count": 4044,
-      "open_issues_count": 459,
-      "language": "C++",
-      "gem_score": 23.69,
-      "momentum_trend": 1.01,
-      "recent_commits": 97,
-      "merged_prs_count": 50,
+      "name": "Droidspaces-OSS",
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "stars": 2897,
+      "forks_count": 312,
+      "open_issues_count": 1,
+      "language": "Kotlin",
+      "gem_score": 24.54,
+      "momentum_trend": 5.7,
+      "recent_commits": 19,
+      "merged_prs_count": 9,
       "topics": [
-        "inference",
-        "deep-learning",
-        "openvino"
+        "android",
+        "containerization",
+        "docker"
       ],
       "activity": [
-        58,
-        99,
-        130,
-        97
+        3,
+        0,
+        7,
+        19
       ],
-      "good_first_issues_url": "https://github.com/openvinotoolkit/openvino/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": true,
-      "pushed_at": "2026-12-03T14:13:55Z",
+      "good_first_issues_url": "https://github.com/ravindu644/Droidspaces-OSS/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-04T09:21:24Z",
       "is_hype": true,
-      "license": "Apache-2.0",
+      "license": "GPL-3.0",
       "latest_release": {
-        "tag": "2026.5.0",
-        "published_at": "2026-11-30T15:09:28Z"
+        "tag": "v7.2.0",
+        "published_at": "2026-11-07T12:43:55Z"
       },
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60459,
+      "forks_count": 4861,
+      "open_issues_count": 73,
+      "language": "TypeScript",
+      "gem_score": 22.78,
+      "momentum_trend": 1.03,
+      "recent_commits": 51,
+      "merged_prs_count": 46,
+      "topics": [
+        "mcp-server",
+        "puppeteer",
+        "chrome-devtools"
+      ],
+      "activity": [
+        49,
+        40,
+        59,
+        51
+      ],
+      "good_first_issues_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-03T15:55:33Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "chrome-devtools-mcp-v1.15.0",
+        "published_at": "2026-12-02T12:51:36Z"
+      },
+      "featured": true,
+      "maintenance_score": 18,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
       "name": "karl2d",
       "full_name": "karl-zylinski/karl2d",
       "description": "Odin 2D game library. Beginner friendly and easy to modify.",
       "url": "https://github.com/karl-zylinski/karl2d",
-      "stars": 735,
+      "stars": 736,
       "forks_count": 65,
       "open_issues_count": 27,
       "language": "Odin",
-      "gem_score": 23.67,
-      "momentum_trend": 5.25,
-      "recent_commits": 14,
-      "merged_prs_count": 14,
+      "gem_score": 22.4,
+      "momentum_trend": 4.88,
+      "recent_commits": 13,
+      "merged_prs_count": 11,
       "topics": [
         "gamedev",
         "odin",
         "odin-lang"
       ],
       "activity": [
-        2,
+        1,
         3,
-        3,
-        14
+        4,
+        13
       ],
       "good_first_issues_url": "https://github.com/karl-zylinski/karl2d/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -222,60 +180,99 @@
         "published_at": "2026-12-01T21:03:27Z"
       },
       "featured": false,
-      "maintenance_score": 1,
+      "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
-      "name": "firecrawl",
-      "full_name": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 215949,
-      "forks_count": 11514,
-      "open_issues_count": 162,
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 16751,
+      "forks_count": 1151,
+      "open_issues_count": 85,
       "language": "TypeScript",
-      "gem_score": 17.64,
-      "momentum_trend": 0.39,
-      "recent_commits": 30,
-      "merged_prs_count": 43,
+      "gem_score": 21.36,
+      "momentum_trend": 1.06,
+      "recent_commits": 34,
+      "merged_prs_count": 50,
       "topics": [
-        "ai",
-        "crawler",
-        "markdown"
+        "agents",
+        "generative-ui",
+        "ai"
       ],
       "activity": [
-        56,
-        85,
-        87,
-        30
+        36,
+        23,
+        37,
+        34
       ],
-      "good_first_issues_url": "https://github.com/firecrawl/firecrawl/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/thesysdev/openui/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": true,
-      "pushed_at": "2026-12-03T14:24:21Z",
-      "is_hype": true,
-      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-04T12:43:21Z",
+      "is_hype": false,
+      "license": "MIT",
       "latest_release": {
-        "tag": "v2.11.0",
-        "published_at": "2026-06-19T15:09:30Z"
+        "tag": "@openuidev/react-lang@1.2.1",
+        "published_at": "2026-12-04T08:56:34Z"
       },
       "featured": true,
-      "maintenance_score": 1,
-      "bundle_size": 225520,
+      "maintenance_score": 0,
+      "bundle_size": 223469,
       "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
+    },
+    {
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "stars": 31108,
+      "forks_count": 2524,
+      "open_issues_count": 281,
+      "language": "TypeScript",
+      "gem_score": 19.8,
+      "momentum_trend": 0.99,
+      "recent_commits": 553,
+      "merged_prs_count": 50,
+      "topics": [
+        "environment-variables",
+        "secret-management",
+        "secrets"
+      ],
+      "activity": [
+        477,
+        635,
+        565,
+        553
+      ],
+      "good_first_issues_url": "https://github.com/Infisical/infisical/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-04T12:17:57Z",
+      "is_hype": true,
+      "license": "NOASSERTION",
+      "latest_release": {
+        "tag": "v0.167.22",
+        "published_at": "2026-12-04T01:17:36Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
       "name": "Skald",
       "full_name": "BuLEEto/Skald",
       "description": "A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode.",
       "url": "https://github.com/BuLEEto/Skald",
-      "stars": 209,
+      "stars": 210,
       "forks_count": 17,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 17.47,
+      "gem_score": 17.42,
       "momentum_trend": 0.55,
       "recent_commits": 2,
       "merged_prs_count": 1,
@@ -300,43 +297,81 @@
       "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
-      "name": "diagram-design",
-      "full_name": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 78348,
-      "forks_count": 5447,
-      "open_issues_count": 18,
-      "language": "HTML",
-      "gem_score": 11.18,
-      "momentum_trend": 1.03,
-      "recent_commits": 26,
-      "merged_prs_count": 50,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex"
-      ],
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 338982,
+      "forks_count": 28609,
+      "open_issues_count": 219,
+      "language": "Shell",
+      "gem_score": 14.28,
+      "momentum_trend": 3.46,
+      "recent_commits": 15,
+      "merged_prs_count": 19,
+      "topics": [],
       "activity": [
-        26,
-        28,
-        22,
-        26
+        2,
+        4,
+        7,
+        15
       ],
-      "good_first_issues_url": "https://github.com/cathrynlavery/diagram-design/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/mattpocock/skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-01T23:45:54Z",
+      "pushed_at": "2026-12-04T09:07:10Z",
       "is_hype": true,
       "license": "MIT",
-      "latest_release": null,
+      "latest_release": {
+        "tag": "v1.3.2",
+        "published_at": "2026-10-29T10:27:41Z"
+      },
       "featured": true,
-      "maintenance_score": 20,
+      "maintenance_score": 0,
       "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "is_verified": true,
+      "first_seen": "2026-12-04T12:52:16.413Z"
+    },
+    {
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "stars": 90879,
+      "forks_count": 39476,
+      "open_issues_count": 387,
+      "language": "C++",
+      "gem_score": 12.09,
+      "momentum_trend": 0.62,
+      "recent_commits": 50,
+      "merged_prs_count": 37,
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "p2p"
+      ],
+      "activity": [
+        66,
+        75,
+        102,
+        50
+      ],
+      "good_first_issues_url": "https://github.com/bitcoin/bitcoin/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-03T15:58:27Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v32.1",
+        "published_at": "2026-10-28T14:23:53Z"
+      },
+      "featured": true,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -347,9 +382,9 @@
       "forks_count": 396,
       "open_issues_count": 0,
       "language": "Mojo",
-      "gem_score": 10.4,
-      "momentum_trend": 0.96,
-      "recent_commits": 9,
+      "gem_score": 10.67,
+      "momentum_trend": 1.03,
+      "recent_commits": 10,
       "merged_prs_count": 0,
       "topics": [
         "mojo",
@@ -357,147 +392,31 @@
         "learn-by-doing"
       ],
       "activity": [
-        11,
-        7,
+        13,
+        6,
         10,
-        9
+        10
       ],
       "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T07:38:48Z",
+      "pushed_at": "2026-12-04T07:10:49Z",
       "is_hype": false,
       "license": "NOASSERTION",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 135,
+      "maintenance_score": 136,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-03T14:25:19.115Z"
-    },
-    {
-      "name": "nginx",
-      "full_name": "nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "url": "https://github.com/nginx/nginx",
-      "stars": 34316,
-      "forks_count": 8692,
-      "open_issues_count": 160,
-      "language": "C",
-      "gem_score": 10.12,
-      "momentum_trend": 0.47,
-      "recent_commits": 6,
-      "merged_prs_count": 23,
-      "topics": [
-        "content-cache",
-        "load-balancer",
-        "reverse-proxy"
-      ],
-      "activity": [
-        23,
-        1,
-        14,
-        6
-      ],
-      "good_first_issues_url": "https://github.com/nginx/nginx/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": true,
-      "pushed_at": "2026-11-27T15:22:15Z",
-      "is_hype": false,
-      "license": "BSD-2-Clause",
-      "latest_release": {
-        "tag": "release-1.31.10",
-        "published_at": "2026-11-23T15:39:30Z"
-      },
-      "featured": true,
-      "maintenance_score": 9,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
-    },
-    {
-      "name": "superpowers",
-      "full_name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "stars": 331958,
-      "forks_count": 29699,
-      "open_issues_count": 215,
-      "language": "Shell",
-      "gem_score": 8.76,
-      "momentum_trend": 0,
-      "recent_commits": 0,
-      "merged_prs_count": 2,
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding"
-      ],
-      "activity": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "good_first_issues_url": "https://github.com/obra/superpowers/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-11-28T05:13:56Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v7.0.2",
-        "published_at": "2026-11-03T22:17:54Z"
-      },
-      "featured": true,
-      "maintenance_score": 8,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
-    },
-    {
-      "name": "minimind",
-      "full_name": "jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "url": "https://github.com/jingyaogong/minimind",
-      "stars": 75165,
-      "forks_count": 9957,
-      "open_issues_count": 34,
-      "language": "Python",
-      "gem_score": 8.75,
-      "momentum_trend": 0,
-      "recent_commits": 0,
-      "merged_prs_count": 12,
-      "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "activity": [
-        0,
-        15,
-        19,
-        0
-      ],
-      "good_first_issues_url": "https://github.com/jingyaogong/minimind/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": true,
-      "pushed_at": "2026-11-26T08:55:11Z",
-      "is_hype": true,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v2",
-        "published_at": "2025-10-21T14:37:05Z"
-      },
-      "featured": true,
-      "maintenance_score": 7,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
       "name": "ols",
       "full_name": "DanielGavin/ols",
       "description": "Language server for Odin",
       "url": "https://github.com/DanielGavin/ols",
-      "stars": 1244,
+      "stars": 1246,
       "forks_count": 205,
-      "open_issues_count": 114,
+      "open_issues_count": 115,
       "language": "Odin",
       "gem_score": 7.79,
       "momentum_trend": 0.5,
@@ -524,10 +443,10 @@
         "published_at": "2026-11-21T00:10:09Z"
       },
       "featured": false,
-      "maintenance_score": 4,
+      "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
       "name": "odin-tracy",
@@ -560,45 +479,85 @@
       "license": "BSD-3-Clause",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 1,
+      "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     },
     {
-      "name": "CLI-Anything",
-      "full_name": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars": 70319,
-      "forks_count": 6597,
-      "open_issues_count": 124,
-      "language": "Python",
-      "gem_score": 1.99,
+      "name": "TradingAgents",
+      "full_name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars": 124759,
+      "forks_count": 23851,
+      "open_issues_count": 56,
+      "language": "TypeScript",
+      "gem_score": 1.66,
       "momentum_trend": 0,
       "recent_commits": 0,
       "merged_prs_count": 0,
-      "topics": [],
+      "topics": [
+        "agent",
+        "finance",
+        "llm"
+      ],
+      "activity": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "good_first_issues_url": "https://github.com/TauricResearch/TradingAgents/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-01T22:10:33Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v1.0.1",
+        "published_at": "2026-11-25T07:48:13Z"
+      },
+      "featured": true,
+      "maintenance_score": 48,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-04T12:52:16.413Z"
+    },
+    {
+      "name": "ciencia-da-computacao",
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "stars": 21208,
+      "forks_count": 1710,
+      "open_issues_count": 8,
+      "language": "Plain Text",
+      "gem_score": 0.45,
+      "momentum_trend": 0,
+      "recent_commits": 0,
+      "merged_prs_count": 0,
+      "topics": [
+        "awesome-list",
+        "curriculo",
+        "cursos"
+      ],
       "activity": [
         0,
         0,
         0,
         0
       ],
-      "good_first_issues_url": "https://github.com/HKUDS/CLI-Anything/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/Universidade-Livre/ciencia-da-computacao/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-11-20T10:05:15Z",
-      "is_hype": true,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v0.4.0",
-        "published_at": "2026-06-25T15:17:49Z"
-      },
-      "featured": true,
-      "maintenance_score": 72,
+      "pushed_at": "2026-05-20T23:56:38Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 197,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-03T14:25:19.115Z"
+      "first_seen": "2026-12-04T12:52:16.413Z"
     }
   ]
 }
