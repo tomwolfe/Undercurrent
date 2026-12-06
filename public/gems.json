@@ -1,30 +1,214 @@
 {
-  "last_mined": "2026-12-05T19:57:18.706Z",
-  "count": 16,
+  "last_mined": "2026-12-06T05:50:04.171Z",
+  "count": 42,
   "gems": [
+    {
+      "name": "atlas-lean",
+      "full_name": "facebookresearch/atlas-lean",
+      "description": "Large scale formalized mathematics",
+      "url": "https://github.com/facebookresearch/atlas-lean",
+      "stars": 360,
+      "forks_count": 71,
+      "open_issues_count": 1443,
+      "language": "Lean",
+      "gem_score": 91.03,
+      "momentum_trend": 2.27,
+      "recent_commits": 28999,
+      "merged_prs_count": 50,
+      "topics": [],
+      "activity": [
+        6748,
+        4917,
+        26651,
+        28999
+      ],
+      "good_first_issues_url": "https://github.com/facebookresearch/atlas-lean/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:42:58Z",
+      "is_hype": false,
+      "license": "NOASSERTION",
+      "latest_release": {
+        "tag": "v1",
+        "published_at": "2026-08-24T15:03:17Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "gg-framework",
+      "full_name": "KenKaiii/gg-framework",
+      "description": "The coding agent that gets more out of your AI subscription. Fastest and leanest of 20 agents tested, with unlimited local search of real open-source code.",
+      "url": "https://github.com/KenKaiii/gg-framework",
+      "stars": 326,
+      "forks_count": 60,
+      "open_issues_count": 0,
+      "language": "TypeScript",
+      "gem_score": 47.81,
+      "momentum_trend": 1.85,
+      "recent_commits": 98,
+      "merged_prs_count": 22,
+      "topics": [
+        "ai-agent",
+        "anthropic",
+        "claude"
+      ],
+      "activity": [
+        77,
+        37,
+        45,
+        98
+      ],
+      "good_first_issues_url": "https://github.com/KenKaiii/gg-framework/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:35:53Z",
+      "is_hype": true,
+      "license": "AGPL-3.0",
+      "latest_release": {
+        "tag": "v0.139.1",
+        "published_at": "2026-12-06T05:40:47Z"
+      },
+      "featured": false,
+      "maintenance_score": 3,
+      "bundle_size": 38475,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "omarchy-pkgs",
+      "full_name": "omacom/omarchy-pkgs",
+      "description": null,
+      "url": "https://github.com/omacom/omarchy-pkgs",
+      "stars": 170,
+      "forks_count": 593,
+      "open_issues_count": 150,
+      "language": "Shell",
+      "gem_score": 47.74,
+      "momentum_trend": 1.66,
+      "recent_commits": 1351,
+      "merged_prs_count": 50,
+      "topics": [],
+      "activity": [
+        670,
+        603,
+        1171,
+        1351
+      ],
+      "good_first_issues_url": "https://github.com/omacom/omarchy-pkgs/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:33:40Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "agent-deck",
+      "full_name": "asheshgoplani/agent-deck",
+      "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
+      "url": "https://github.com/asheshgoplani/agent-deck",
+      "stars": 1361,
+      "forks_count": 247,
+      "open_issues_count": 6,
+      "language": "Go",
+      "gem_score": 44.89,
+      "momentum_trend": 1.51,
+      "recent_commits": 87,
+      "merged_prs_count": 50,
+      "topics": [
+        "claude-code",
+        "ai-agents",
+        "ai-coding-assistant"
+      ],
+      "activity": [
+        51,
+        6,
+        116,
+        87
+      ],
+      "good_first_issues_url": "https://github.com/asheshgoplani/agent-deck/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:37:56Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v1.16.43",
+        "published_at": "2026-12-06T03:32:52Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "optio",
+      "full_name": "jonwiggins/optio",
+      "description": "Workflow orchestration for AI agent swarms.",
+      "url": "https://github.com/jonwiggins/optio",
+      "stars": 1141,
+      "forks_count": 145,
+      "open_issues_count": 16,
+      "language": "TypeScript",
+      "gem_score": 44.35,
+      "momentum_trend": 2.52,
+      "recent_commits": 37,
+      "merged_prs_count": 50,
+      "topics": [
+        "agent",
+        "agents",
+        "ai"
+      ],
+      "activity": [
+        6,
+        28,
+        10,
+        37
+      ],
+      "good_first_issues_url": "https://github.com/jonwiggins/optio/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:35:42Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v0.26.11",
+        "published_at": "2026-12-06T04:57:51Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": 12827,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
     {
       "name": "Strata",
       "full_name": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "url": "https://github.com/Niko1221/Strata",
-      "stars": 51845,
-      "forks_count": 5981,
-      "open_issues_count": 1208,
+      "stars": 52236,
+      "forks_count": 6051,
+      "open_issues_count": 1251,
       "language": "C++",
-      "gem_score": 41.48,
-      "momentum_trend": 1.64,
-      "recent_commits": 1694,
+      "gem_score": 41.53,
+      "momentum_trend": 1.72,
+      "recent_commits": 1740,
       "merged_prs_count": 33,
       "topics": [],
       "activity": [
-        999,
-        1326,
-        767,
-        1694
+        972,
+        1345,
+        720,
+        1740
       ],
       "good_first_issues_url": "https://github.com/Niko1221/Strata/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-05T08:58:17Z",
+      "pushed_at": "2026-12-05T21:13:44Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -32,23 +216,292 @@
         "published_at": "2026-12-05T09:01:02Z"
       },
       "featured": true,
-      "maintenance_score": 69,
+      "maintenance_score": 70,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "SurveyController",
+      "full_name": "SurveyController/SurveyController",
+      "description": "适用于问卷星、腾讯问卷、Credamo见数平台的纯HTTP高并发提交程序",
+      "url": "https://github.com/SurveyController/SurveyController",
+      "stars": 162,
+      "forks_count": 25,
+      "open_issues_count": 2,
+      "language": "Python",
+      "gem_score": 41.36,
+      "momentum_trend": 1.24,
+      "recent_commits": 26,
+      "merged_prs_count": 5,
+      "topics": [
+        "homework",
+        "python",
+        "college-students"
+      ],
+      "activity": [
+        33,
+        11,
+        19,
+        26
+      ],
+      "good_first_issues_url": "https://github.com/SurveyController/SurveyController/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-06T05:40:36Z",
+      "is_hype": false,
+      "license": "GPL-3.0",
+      "latest_release": {
+        "tag": "v5.1.0",
+        "published_at": "2026-12-04T06:54:48Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "slackcli",
+      "full_name": "shaharia-lab/slackcli",
+      "description": "Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed.",
+      "url": "https://github.com/shaharia-lab/slackcli",
+      "stars": 304,
+      "forks_count": 75,
+      "open_issues_count": 4,
+      "language": "TypeScript",
+      "gem_score": 40.39,
+      "momentum_trend": 1.7,
+      "recent_commits": 13,
+      "merged_prs_count": 41,
+      "topics": [
+        "ai-tools",
+        "automation",
+        "cli"
+      ],
+      "activity": [
+        14,
+        4,
+        5,
+        13
+      ],
+      "good_first_issues_url": "https://github.com/shaharia-lab/slackcli/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:35:12Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v0.20.0",
+        "published_at": "2026-12-05T19:09:01Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "smithers",
+      "full_name": "smithersai/smithers",
+      "description": "Durable TypeScript workflows with a build system's cache. Edit a coding-agent flow and keep every completed step whose inputs didn't change.",
+      "url": "https://github.com/smithersai/smithers",
+      "stars": 464,
+      "forks_count": 49,
+      "open_issues_count": 60,
+      "language": "TypeScript",
+      "gem_score": 39.05,
+      "momentum_trend": 0.06,
+      "recent_commits": 68,
+      "merged_prs_count": 2,
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "background-agents"
+      ],
+      "activity": [
+        2374,
+        532,
+        446,
+        68
+      ],
+      "good_first_issues_url": "https://github.com/smithersai/smithers/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:41:51Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v0.35.0",
+        "published_at": "2026-08-17T20:36:00Z"
+      },
+      "featured": false,
+      "maintenance_score": 12,
+      "bundle_size": 27450,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "humming",
+      "full_name": "vllm-project/humming",
+      "description": "Humming is a high-performance, lightweight, and highly flexible JIT (Just-In-Time) compiled GEMM kernel library specifically designed for quantized inference.",
+      "url": "https://github.com/vllm-project/humming",
+      "stars": 391,
+      "forks_count": 103,
+      "open_issues_count": 7,
+      "language": "Python",
+      "gem_score": 36.94,
+      "momentum_trend": 1.65,
+      "recent_commits": 11,
+      "merged_prs_count": 31,
+      "topics": [],
+      "activity": [
+        10,
+        3,
+        7,
+        11
+      ],
+      "good_first_issues_url": "https://github.com/vllm-project/humming/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:33:59Z",
+      "is_hype": false,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v0.1.20",
+        "published_at": "2026-11-16T19:53:15Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "UniClipboard",
+      "full_name": "UniClipboard/UniClipboard",
+      "description": "Real-time clipboard sync across all your devices — local-first, peer-to-peer, and end-to-end encrypted. No account. No cloud dependency. No central server.",
+      "url": "https://github.com/UniClipboard/UniClipboard",
+      "stars": 2138,
+      "forks_count": 112,
+      "open_issues_count": 97,
+      "language": "Go",
+      "gem_score": 36.49,
+      "momentum_trend": 2.83,
+      "recent_commits": 617,
+      "merged_prs_count": 50,
+      "topics": [
+        "clipboard-manager",
+        "clipboardsync",
+        "cross-platform"
+      ],
+      "activity": [
+        199,
+        172,
+        282,
+        617
+      ],
+      "good_first_issues_url": "https://github.com/UniClipboard/UniClipboard/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-06T05:40:26Z",
+      "is_hype": false,
+      "license": "AGPL-3.0",
+      "latest_release": {
+        "tag": "desktop/v2.2.0-build.8",
+        "published_at": "2026-12-04T06:12:17Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "cache-dit",
+      "full_name": "vipshop/cache-dit",
+      "description": "A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs.",
+      "url": "https://github.com/vipshop/cache-dit",
+      "stars": 1316,
+      "forks_count": 102,
+      "open_issues_count": 116,
+      "language": "Python",
+      "gem_score": 35.08,
+      "momentum_trend": 0.73,
+      "recent_commits": 60,
+      "merged_prs_count": 50,
+      "topics": [
+        "flux2-klein",
+        "svdquant",
+        "flux3"
+      ],
+      "activity": [
+        71,
+        66,
+        110,
+        60
+      ],
+      "good_first_issues_url": "https://github.com/vipshop/cache-dit/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-06T05:35:22Z",
+      "is_hype": false,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v1.5.8",
+        "published_at": "2026-12-03T07:56:25Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "deep-student",
+      "full_name": "helixnow/deep-student",
+      "description": "An open-source, local-first AI learning workbench",
+      "url": "https://github.com/helixnow/deep-student",
+      "stars": 489,
+      "forks_count": 84,
+      "open_issues_count": 9,
+      "language": "TypeScript",
+      "gem_score": 29.94,
+      "momentum_trend": 0.4,
+      "recent_commits": 23,
+      "merged_prs_count": 35,
+      "topics": [
+        "ai-agent",
+        "anki",
+        "education"
+      ],
+      "activity": [
+        4,
+        48,
+        122,
+        23
+      ],
+      "good_first_issues_url": "https://github.com/helixnow/deep-student/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:38:26Z",
+      "is_hype": true,
+      "license": "AGPL-3.0",
+      "latest_release": {
+        "tag": "v0.20.22",
+        "published_at": "2026-12-05T17:00:56Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "omlx",
       "full_name": "jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "url": "https://github.com/jundot/omlx",
-      "stars": 24415,
-      "forks_count": 2333,
-      "open_issues_count": 262,
+      "stars": 24535,
+      "forks_count": 2361,
+      "open_issues_count": 269,
       "language": "Python",
-      "gem_score": 29.25,
-      "momentum_trend": 0.83,
-      "recent_commits": 99,
+      "gem_score": 29.29,
+      "momentum_trend": 0.86,
+      "recent_commits": 102,
       "merged_prs_count": 50,
       "topics": [
         "apple-silicon",
@@ -59,11 +512,11 @@
         103,
         110,
         143,
-        99
+        102
       ],
       "good_first_issues_url": "https://github.com/jundot/omlx/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-05T11:41:35Z",
+      "pushed_at": "2026-12-06T03:22:07Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": {
@@ -74,52 +527,127 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "emailflare",
+      "full_name": "0xdps/emailflare",
+      "description": "Self-hosted email sending platform built on Cloudflare Email Sending — REST API, admin UI, templates, domain management, scoped API keys, all in one Docker container.",
+      "url": "https://github.com/0xdps/emailflare",
+      "stars": 278,
+      "forks_count": 41,
+      "open_issues_count": 0,
+      "language": "TypeScript",
+      "gem_score": 28.77,
+      "momentum_trend": 0.35,
+      "recent_commits": 6,
+      "merged_prs_count": 4,
+      "topics": [
+        "cloudflare",
+        "docker",
+        "email"
+      ],
+      "activity": [
+        22,
+        19,
+        11,
+        6
+      ],
+      "good_first_issues_url": "https://github.com/0xdps/emailflare/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:38:35Z",
+      "is_hype": true,
+      "license": "NOASSERTION",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "plugins",
       "full_name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": 21860,
-      "forks_count": 2730,
+      "stars": 21956,
+      "forks_count": 2764,
       "open_issues_count": 159,
       "language": "TypeScript",
-      "gem_score": 27.07,
-      "momentum_trend": 1.61,
-      "recent_commits": 58,
+      "gem_score": 27.13,
+      "momentum_trend": 1.65,
+      "recent_commits": 60,
       "merged_prs_count": 50,
       "topics": [],
       "activity": [
-        35,
-        50,
-        23,
-        58
+        36,
+        52,
+        21,
+        60
       ],
       "good_first_issues_url": "https://github.com/cursor/plugins/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-05T07:20:59Z",
+      "pushed_at": "2026-12-05T22:25:54Z",
       "is_hype": false,
       "latest_release": null,
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "BD2ModManager",
+      "full_name": "bruhnn/BD2ModManager",
+      "description": "Brown Dust 2 Mod Manager to help you manage mods.",
+      "url": "https://github.com/bruhnn/BD2ModManager",
+      "stars": 463,
+      "forks_count": 28,
+      "open_issues_count": 0,
+      "language": "Rust",
+      "gem_score": 27.01,
+      "momentum_trend": 1.84,
+      "recent_commits": 38,
+      "merged_prs_count": 13,
+      "topics": [
+        "browndust",
+        "modmanager",
+        "browndust2"
+      ],
+      "activity": [
+        17,
+        41,
+        4,
+        38
+      ],
+      "good_first_issues_url": "https://github.com/bruhnn/BD2ModManager/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:35:30Z",
+      "is_hype": false,
+      "license": "GPL-3.0",
+      "latest_release": {
+        "tag": "v4.4.1",
+        "published_at": "2026-12-03T04:18:40Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "karl2d",
       "full_name": "karl-zylinski/karl2d",
       "description": "Odin 2D game library. Beginner friendly and easy to modify.",
       "url": "https://github.com/karl-zylinski/karl2d",
-      "stars": 738,
+      "stars": 739,
       "forks_count": 65,
-      "open_issues_count": 27,
+      "open_issues_count": 26,
       "language": "Odin",
-      "gem_score": 23.14,
-      "momentum_trend": 6.43,
-      "recent_commits": 15,
-      "merged_prs_count": 12,
+      "gem_score": 23.88,
+      "momentum_trend": 3.5,
+      "recent_commits": 14,
+      "merged_prs_count": 15,
       "topics": [
         "gamedev",
         "odin",
@@ -128,12 +656,12 @@
       "activity": [
         0,
         3,
-        4,
-        15
+        9,
+        14
       ],
       "good_first_issues_url": "https://github.com/karl-zylinski/karl2d/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-05T19:03:30Z",
+      "pushed_at": "2026-12-05T20:34:06Z",
       "is_hype": false,
       "license": "Zlib",
       "latest_release": {
@@ -144,31 +672,70 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "Simple-The_Game_Engine",
+      "full_name": "LegedsDaD/Simple-The_Game_Engine",
+      "description": "Pro‑Ready Python Game Engine",
+      "url": "https://github.com/LegedsDaD/Simple-The_Game_Engine",
+      "stars": 156,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "language": "C++",
+      "gem_score": 22.04,
+      "momentum_trend": 3.18,
+      "recent_commits": 18,
+      "merged_prs_count": 0,
+      "topics": [
+        "game-engine",
+        "godot",
+        "unity"
+      ],
+      "activity": [
+        0,
+        0,
+        17,
+        18
+      ],
+      "good_first_issues_url": "https://github.com/LegedsDaD/Simple-The_Game_Engine/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:37:14Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v1.1.1",
+        "published_at": "2026-04-15T12:13:49Z"
+      },
+      "featured": false,
+      "maintenance_score": 999,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "free-claude-code",
       "full_name": "Alishahryar1/free-claude-code",
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "url": "https://github.com/Alishahryar1/free-claude-code",
-      "stars": 77127,
-      "forks_count": 12049,
+      "stars": 77454,
+      "forks_count": 12104,
       "open_issues_count": 352,
       "language": "Python",
-      "gem_score": 21.84,
+      "gem_score": 21.82,
       "momentum_trend": 0.68,
       "recent_commits": 14,
       "merged_prs_count": 50,
       "topics": [],
       "activity": [
-        18,
-        30,
-        14,
+        26,
+        24,
+        12,
         14
       ],
       "good_first_issues_url": "https://github.com/Alishahryar1/free-claude-code/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T22:46:42Z",
+      "pushed_at": "2026-12-06T02:59:06Z",
       "is_hype": true,
       "license": "NOASSERTION",
       "latest_release": {
@@ -176,23 +743,23 @@
         "published_at": "2026-12-03T11:14:57Z"
       },
       "featured": false,
-      "maintenance_score": 27,
+      "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "unsloth",
       "full_name": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "url": "https://github.com/unslothai/unsloth",
-      "stars": 81119,
-      "forks_count": 7650,
-      "open_issues_count": 319,
+      "stars": 81305,
+      "forks_count": 7680,
+      "open_issues_count": 327,
       "language": "Python",
-      "gem_score": 21.56,
-      "momentum_trend": 1.32,
-      "recent_commits": 1202,
+      "gem_score": 21.62,
+      "momentum_trend": 1.38,
+      "recent_commits": 1268,
       "merged_prs_count": 50,
       "topics": [
         "fine-tuning",
@@ -200,14 +767,14 @@
         "llms"
       ],
       "activity": [
-        652,
-        801,
-        1279,
-        1202
+        636,
+        849,
+        1268,
+        1268
       ],
       "good_first_issues_url": "https://github.com/unslothai/unsloth/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-05T19:50:06Z",
+      "pushed_at": "2026-12-06T05:42:12Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": {
@@ -218,18 +785,18 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "openui",
       "full_name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "url": "https://github.com/thesysdev/openui",
-      "stars": 18035,
-      "forks_count": 1311,
+      "stars": 18423,
+      "forks_count": 1347,
       "open_issues_count": 88,
       "language": "TypeScript",
-      "gem_score": 21.44,
+      "gem_score": 21.39,
       "momentum_trend": 1.33,
       "recent_commits": 40,
       "merged_prs_count": 50,
@@ -246,7 +813,7 @@
       ],
       "good_first_issues_url": "https://github.com/thesysdev/openui/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": true,
-      "pushed_at": "2026-12-05T19:47:52Z",
+      "pushed_at": "2026-12-05T23:37:17Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": {
@@ -257,57 +824,20 @@
       "maintenance_score": 0,
       "bundle_size": 223469,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
-    },
-    {
-      "name": "llama.cpp",
-      "full_name": "ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 137563,
-      "forks_count": 26633,
-      "open_issues_count": 756,
-      "language": "C++",
-      "gem_score": 20.3,
-      "momentum_trend": 0.83,
-      "recent_commits": 179,
-      "merged_prs_count": 48,
-      "topics": [
-        "ggml"
-      ],
-      "activity": [
-        195,
-        236,
-        217,
-        179
-      ],
-      "good_first_issues_url": "https://github.com/ggml-org/llama.cpp/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": true,
-      "pushed_at": "2026-12-05T19:04:12Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v1.1.1",
-        "published_at": "2026-12-04T08:21:49Z"
-      },
-      "featured": true,
-      "maintenance_score": 487,
-      "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "infisical",
       "full_name": "Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
-      "stars": 31839,
-      "forks_count": 2691,
+      "stars": 32098,
+      "forks_count": 2731,
       "open_issues_count": 282,
       "language": "TypeScript",
-      "gem_score": 19.86,
-      "momentum_trend": 1.08,
-      "recent_commits": 616,
+      "gem_score": 20.39,
+      "momentum_trend": 1.04,
+      "recent_commits": 1024,
       "merged_prs_count": 50,
       "topics": [
         "environment-variables",
@@ -315,14 +845,14 @@
         "secrets"
       ],
       "activity": [
-        513,
-        607,
-        593,
-        616
+        997,
+        922,
+        1033,
+        1024
       ],
       "good_first_issues_url": "https://github.com/Infisical/infisical/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": true,
-      "pushed_at": "2026-12-05T19:22:58Z",
+      "pushed_at": "2026-12-06T05:22:41Z",
       "is_hype": true,
       "license": "NOASSERTION",
       "latest_release": {
@@ -330,10 +860,47 @@
         "published_at": "2026-12-04T23:20:13Z"
       },
       "featured": true,
-      "maintenance_score": 1,
+      "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "llama.cpp",
+      "full_name": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "stars": 137714,
+      "forks_count": 26687,
+      "open_issues_count": 748,
+      "language": "C++",
+      "gem_score": 20.3,
+      "momentum_trend": 0.84,
+      "recent_commits": 181,
+      "merged_prs_count": 48,
+      "topics": [
+        "ggml"
+      ],
+      "activity": [
+        208,
+        220,
+        216,
+        181
+      ],
+      "good_first_issues_url": "https://github.com/ggml-org/llama.cpp/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-06T03:23:07Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v1.1.1",
+        "published_at": "2026-12-04T08:21:49Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "Skald",
@@ -344,9 +911,9 @@
       "forks_count": 17,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 17.37,
-      "momentum_trend": 0.55,
-      "recent_commits": 2,
+      "gem_score": 20.15,
+      "momentum_trend": 1.09,
+      "recent_commits": 4,
       "merged_prs_count": 1,
       "topics": [
         "cross-platform",
@@ -357,11 +924,11 @@
         0,
         9,
         2,
-        2
+        4
       ],
       "good_first_issues_url": "https://github.com/BuLEEto/Skald/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-03T08:41:46Z",
+      "pushed_at": "2026-12-05T22:04:39Z",
       "is_hype": false,
       "license": "Zlib",
       "latest_release": null,
@@ -369,18 +936,128 @@
       "maintenance_score": 4,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "EDDI",
+      "full_name": "labsai/EDDI",
+      "description": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
+      "url": "https://github.com/labsai/EDDI",
+      "stars": 393,
+      "forks_count": 132,
+      "open_issues_count": 26,
+      "language": "Java",
+      "gem_score": 19.79,
+      "momentum_trend": 0.81,
+      "recent_commits": 72,
+      "merged_prs_count": 50,
+      "topics": [
+        "mongodb",
+        "java",
+        "conversational-ai"
+      ],
+      "activity": [
+        76,
+        151,
+        39,
+        72
+      ],
+      "good_first_issues_url": "https://github.com/labsai/EDDI/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-06T05:37:56Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "6.7.1",
+        "published_at": "2026-11-24T00:27:28Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "py3plex",
+      "full_name": "SkBlaz/py3plex",
+      "description": "Py3plex - A multilayer complex network visualization and analysis library in python3",
+      "url": "https://github.com/SkBlaz/py3plex",
+      "stars": 189,
+      "forks_count": 38,
+      "open_issues_count": 2,
+      "language": "Python",
+      "gem_score": 19.79,
+      "momentum_trend": 0.44,
+      "recent_commits": 24,
+      "merged_prs_count": 50,
+      "topics": [
+        "biological-data-analysis",
+        "complex-networks",
+        "data-science"
+      ],
+      "activity": [
+        49,
+        7,
+        107,
+        24
+      ],
+      "good_first_issues_url": "https://github.com/SkBlaz/py3plex/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:35:58Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v2.0.94",
+        "published_at": "2026-11-24T11:37:06Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "hcb",
+      "full_name": "hackclub/hcb",
+      "description": "🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives.",
+      "url": "https://github.com/hackclub/hcb",
+      "stars": 882,
+      "forks_count": 151,
+      "open_issues_count": 262,
+      "language": "Ruby",
+      "gem_score": 16.29,
+      "momentum_trend": 0.67,
+      "recent_commits": 82,
+      "merged_prs_count": 50,
+      "topics": [],
+      "activity": [
+        81,
+        157,
+        129,
+        82
+      ],
+      "good_first_issues_url": "https://github.com/hackclub/hcb/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:33:23Z",
+      "is_hype": false,
+      "license": "AGPL-3.0",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "skills",
       "full_name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 340340,
-      "forks_count": 28859,
-      "open_issues_count": 209,
+      "stars": 340646,
+      "forks_count": 28910,
+      "open_issues_count": 210,
       "language": "Shell",
-      "gem_score": 16,
+      "gem_score": 15.99,
       "momentum_trend": 4.31,
       "recent_commits": 23,
       "merged_prs_count": 30,
@@ -404,15 +1081,88 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "librebooking",
+      "full_name": "LibreBooking/librebooking",
+      "description": "LibreBooking is an open-source resource scheduling solution. It provides a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. The \"main\" branch contains the latest code of the project.",
+      "url": "https://github.com/LibreBooking/librebooking",
+      "stars": 861,
+      "forks_count": 404,
+      "open_issues_count": 30,
+      "language": "PHP",
+      "gem_score": 15.39,
+      "momentum_trend": 1.39,
+      "recent_commits": 89,
+      "merged_prs_count": 50,
+      "topics": [
+        "resource-management",
+        "scheduler"
+      ],
+      "activity": [
+        86,
+        81,
+        25,
+        89
+      ],
+      "good_first_issues_url": "https://github.com/LibreBooking/librebooking/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:37:38Z",
+      "is_hype": true,
+      "license": "GPL-3.0",
+      "latest_release": {
+        "tag": "v8.0.0",
+        "published_at": "2026-12-03T17:05:23Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "revyl-cli",
+      "full_name": "RevylAI/revyl-cli",
+      "description": "CLI ",
+      "url": "https://github.com/RevylAI/revyl-cli",
+      "stars": 524,
+      "forks_count": 25,
+      "open_issues_count": 0,
+      "language": "Go",
+      "gem_score": 13.21,
+      "momentum_trend": 1.35,
+      "recent_commits": 91,
+      "merged_prs_count": 0,
+      "topics": [],
+      "activity": [
+        73,
+        45,
+        84,
+        91
+      ],
+      "good_first_issues_url": "https://github.com/RevylAI/revyl-cli/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:39:00Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v0.2.173",
+        "published_at": "2026-12-06T03:52:41Z"
+      },
+      "featured": false,
+      "maintenance_score": 165,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "bitcoin",
       "full_name": "bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "url": "https://github.com/bitcoin/bitcoin",
-      "stars": 91260,
-      "forks_count": 39632,
+      "stars": 91352,
+      "forks_count": 39665,
       "open_issues_count": 387,
       "language": "C++",
       "gem_score": 12.64,
@@ -443,7 +1193,85 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "zsv",
+      "full_name": "liquidaty/zsv",
+      "description": "zsv+lib: tabular data swiss-army knife CLI + world's fastest (simd) CSV parser",
+      "url": "https://github.com/liquidaty/zsv",
+      "stars": 419,
+      "forks_count": 25,
+      "open_issues_count": 21,
+      "language": "C",
+      "gem_score": 11.29,
+      "momentum_trend": 4.8,
+      "recent_commits": 8,
+      "merged_prs_count": 14,
+      "topics": [
+        "csv",
+        "json",
+        "simd"
+      ],
+      "activity": [
+        3,
+        0,
+        2,
+        8
+      ],
+      "good_first_issues_url": "https://github.com/liquidaty/zsv/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:38:23Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v1.4.4",
+        "published_at": "2026-10-12T16:52:47Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "eladmin-mp",
+      "full_name": "elunez/eladmin-mp",
+      "description": "eladmin mybatis-plus版本：项目基于 Spring Boot 2.7.18 、MyBatis-Plus、Spring Security、Redis、Vue的前后端分离的后台管理系统， 权限控制采用 RBAC，支持数据字典与数据权限管理，支持一键生成前后端代码，支持动态路由",
+      "url": "https://github.com/elunez/eladmin-mp",
+      "stars": 685,
+      "forks_count": 255,
+      "open_issues_count": 0,
+      "language": "Java",
+      "gem_score": 10.58,
+      "momentum_trend": 1,
+      "recent_commits": 50,
+      "merged_prs_count": 2,
+      "topics": [
+        "admin",
+        "eladmin",
+        "element-ui"
+      ],
+      "activity": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "good_first_issues_url": "https://github.com/elunez/eladmin-mp/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:41:24Z",
+      "is_hype": false,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v1.2",
+        "published_at": "2026-12-05T09:52:50Z"
+      },
+      "featured": false,
+      "maintenance_score": 2,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -479,57 +1307,49 @@
       "maintenance_score": 138,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
-      "name": "ols",
-      "full_name": "DanielGavin/ols",
-      "description": "Language server for Odin",
-      "url": "https://github.com/DanielGavin/ols",
-      "stars": 1247,
-      "forks_count": 205,
-      "open_issues_count": 114,
-      "language": "Odin",
-      "gem_score": 7.79,
-      "momentum_trend": 0.5,
-      "recent_commits": 2,
-      "merged_prs_count": 7,
-      "topics": [
-        "language-server",
-        "odin",
-        "lsp"
-      ],
+      "name": "shadowlibraries.github.io",
+      "full_name": "ShadowLibraries/shadowlibraries.github.io",
+      "description": "Pirate Libraries Archive",
+      "url": "https://github.com/ShadowLibraries/shadowlibraries.github.io",
+      "stars": 395,
+      "forks_count": 26,
+      "open_issues_count": 3,
+      "language": "HTML",
+      "gem_score": 7.59,
+      "momentum_trend": 1,
+      "recent_commits": 2016,
+      "merged_prs_count": 0,
+      "topics": [],
       "activity": [
-        2,
-        8,
-        2,
-        2
+        2016,
+        2016,
+        2016,
+        2016
       ],
-      "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/ShadowLibraries/shadowlibraries.github.io/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-11-29T09:55:27Z",
+      "pushed_at": "2026-12-06T05:40:04Z",
       "is_hype": false,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "dev-2026-11",
-        "published_at": "2026-11-21T00:10:09Z"
-      },
+      "latest_release": null,
       "featured": false,
-      "maintenance_score": 6,
+      "maintenance_score": 999,
       "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "odin-http",
       "full_name": "laytan/odin-http",
       "description": "A HTTP/1.1 client/server implementation for Odin.",
       "url": "https://github.com/laytan/odin-http",
-      "stars": 464,
+      "stars": 465,
       "forks_count": 57,
       "open_issues_count": 15,
       "language": "Odin",
-      "gem_score": 6.73,
+      "gem_score": 6.72,
       "momentum_trend": 0,
       "recent_commits": 0,
       "merged_prs_count": 3,
@@ -546,7 +1366,7 @@
       ],
       "good_first_issues_url": "https://github.com/laytan/odin-http/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-05T02:29:51Z",
+      "pushed_at": "2026-12-06T01:53:12Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": null,
@@ -554,7 +1374,42 @@
       "maintenance_score": 14,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "awesome-ml-internships-2027",
+      "full_name": "zapplyjobs/awesome-ml-internships-2027",
+      "description": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "stars": 477,
+      "forks_count": 39,
+      "open_issues_count": 0,
+      "language": "Plain Text",
+      "gem_score": 6,
+      "momentum_trend": 1.11,
+      "recent_commits": 1096,
+      "merged_prs_count": 0,
+      "topics": [
+        "awesome-list",
+        "internships",
+        "machine-learning"
+      ],
+      "activity": [
+        964,
+        902,
+        1104,
+        1096
+      ],
+      "good_first_issues_url": "https://github.com/zapplyjobs/awesome-ml-internships-2027/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:40:15Z",
+      "is_hype": true,
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 1391,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     },
     {
       "name": "odin-tracy",
@@ -590,7 +1445,118 @@
       "maintenance_score": 4,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-05T19:50:44.173Z"
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "Novel",
+      "full_name": "tickmao/Novel",
+      "description": "📚 Novle setting | 小说书源及软件整理 爱阅书香 / 香色闺阁 / 阅读（含字体、净化规则、TTS配置） ",
+      "url": "https://github.com/tickmao/Novel",
+      "stars": 2035,
+      "forks_count": 88,
+      "open_issues_count": 2,
+      "language": "Python",
+      "gem_score": 5.4,
+      "momentum_trend": 0.7,
+      "recent_commits": 17,
+      "merged_prs_count": 0,
+      "topics": [
+        "novel",
+        "books",
+        "read"
+      ],
+      "activity": [
+        31,
+        21,
+        21,
+        17
+      ],
+      "good_first_issues_url": "https://github.com/tickmao/Novel/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:35:16Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 38,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "New-Grad-Jobs-2027",
+      "full_name": "zapplyjobs/New-Grad-Jobs-2027",
+      "description": "2027 entry-level jobs in tech, finance, healthcare & more — new grad US roles across software, business, operations & beyond",
+      "url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "stars": 1598,
+      "forks_count": 73,
+      "open_issues_count": 0,
+      "language": "HTML",
+      "gem_score": 5.17,
+      "momentum_trend": 1.11,
+      "recent_commits": 1096,
+      "merged_prs_count": 0,
+      "topics": [
+        "university",
+        "jobs",
+        "college"
+      ],
+      "activity": [
+        965,
+        900,
+        1104,
+        1096
+      ],
+      "good_first_issues_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:40:15Z",
+      "is_hype": false,
+      "license": "NOASSERTION",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 659,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
+    },
+    {
+      "name": "raisetheempires",
+      "full_name": "AcidCaos/raisetheempires",
+      "description": "The Empires & Allies preservation project",
+      "url": "https://github.com/AcidCaos/raisetheempires",
+      "stars": 263,
+      "forks_count": 72,
+      "open_issues_count": 15,
+      "language": "Python",
+      "gem_score": 3.33,
+      "momentum_trend": 1,
+      "recent_commits": 1,
+      "merged_prs_count": 0,
+      "topics": [
+        "preservation",
+        "flash",
+        "facebook-game"
+      ],
+      "activity": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "good_first_issues_url": "https://github.com/AcidCaos/raisetheempires/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-06T05:38:13Z",
+      "is_hype": true,
+      "license": "GPL-3.0",
+      "latest_release": {
+        "tag": "0.08a-preview1",
+        "published_at": "2021-08-27T11:54:18Z"
+      },
+      "featured": false,
+      "maintenance_score": 32,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-06T05:42:29.567Z"
     }
   ]
 }
