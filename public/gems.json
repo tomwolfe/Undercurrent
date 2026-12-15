@@ -1,97 +1,136 @@
 {
-  "last_mined": "2026-12-14T03:15:13.275Z",
-  "count": 16,
+  "last_mined": "2026-12-15T09:31:34.862Z",
+  "count": 15,
   "gems": [
     {
-      "name": "worldmonitor",
-      "full_name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "url": "https://github.com/koala73/worldmonitor",
-      "stars": 94277,
-      "forks_count": 14967,
-      "open_issues_count": 259,
-      "language": "TypeScript",
-      "gem_score": 37.63,
-      "momentum_trend": 0.94,
-      "recent_commits": 297,
-      "merged_prs_count": 48,
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "url": "https://github.com/horizon-rust/horizon",
+      "stars": 13358,
+      "forks_count": 2526,
+      "open_issues_count": 959,
+      "language": "Rust",
+      "gem_score": 92.3,
+      "momentum_trend": 1.86,
+      "recent_commits": 1406,
+      "merged_prs_count": 50,
       "topics": [
-        "ai",
-        "dashboard",
-        "geopolitics"
+        "game-engine",
+        "linux",
+        "minecraft"
       ],
       "activity": [
-        288,
-        303,
-        357,
-        297
+        1446,
+        117,
+        708,
+        1406
       ],
-      "good_first_issues_url": "https://github.com/koala73/worldmonitor/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-14T03:06:57Z",
+      "good_first_issues_url": "https://github.com/horizon-rust/horizon/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-15T09:25:24Z",
       "is_hype": false,
-      "license": "AGPL-3.0",
+      "license": "NOASSERTION",
       "latest_release": {
-        "tag": "v2.11.11",
-        "published_at": "2026-12-07T14:28:58Z"
+        "tag": "launcher@0.2.110",
+        "published_at": "2026-12-14T20:51:36Z"
       },
       "featured": true,
-      "maintenance_score": 6,
-      "bundle_size": 9407,
+      "maintenance_score": 0,
+      "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
+    },
+    {
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars": 105441,
+      "forks_count": 9999,
+      "open_issues_count": 98,
+      "language": "TypeScript",
+      "gem_score": 36.66,
+      "momentum_trend": 0.98,
+      "recent_commits": 438,
+      "merged_prs_count": 50,
+      "topics": [
+        "ai",
+        "animation",
+        "ffmpeg"
+      ],
+      "activity": [
+        525,
+        431,
+        390,
+        438
+      ],
+      "good_first_issues_url": "https://github.com/heygen-com/hyperframes/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-15T09:25:20Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v0.10.45",
+        "published_at": "2026-12-15T01:49:01Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "hermes-agent",
       "full_name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 271728,
-      "forks_count": 62450,
-      "open_issues_count": 21103,
+      "stars": 272511,
+      "forks_count": 62482,
+      "open_issues_count": 21268,
       "language": "Python",
-      "gem_score": 37.05,
-      "momentum_trend": 1.44,
-      "recent_commits": 4839,
-      "merged_prs_count": 49,
+      "gem_score": 36.64,
+      "momentum_trend": 1.1,
+      "recent_commits": 4118,
+      "merged_prs_count": 47,
       "topics": [
         "ai",
         "ai-agent",
         "ai-agents"
       ],
       "activity": [
-        2895,
-        2309,
-        4861,
-        4839
+        3047,
+        3192,
+        4978,
+        4118
       ],
       "good_first_issues_url": "https://github.com/NousResearch/hermes-agent/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-14T03:08:10Z",
+      "pushed_at": "2026-12-15T09:22:27Z",
       "is_hype": true,
       "license": "NOASSERTION",
       "latest_release": {
-        "tag": "v1.0.3",
-        "published_at": "2026-12-12T20:35:40Z"
+        "tag": "v1.0.4",
+        "published_at": "2026-12-14T15:00:28Z"
       },
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "llmfit",
       "full_name": "AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "url": "https://github.com/AlexsJones/llmfit",
-      "stars": 40275,
-      "forks_count": 2778,
-      "open_issues_count": 43,
+      "stars": 40970,
+      "forks_count": 2947,
+      "open_issues_count": 44,
       "language": "Rust",
-      "gem_score": 28.8,
-      "momentum_trend": 1.1,
-      "recent_commits": 19,
+      "gem_score": 30.28,
+      "momentum_trend": 2.11,
+      "recent_commits": 38,
       "merged_prs_count": 49,
       "topics": [
         "llm",
@@ -99,178 +138,99 @@
         "localai"
       ],
       "activity": [
-        10,
-        20,
-        22,
-        19
+        21,
+        14,
+        19,
+        38
       ],
       "good_first_issues_url": "https://github.com/AlexsJones/llmfit/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-14T02:07:21Z",
+      "pushed_at": "2026-12-15T09:14:47Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
-        "tag": "v1.1.24",
-        "published_at": "2026-12-13T13:11:33Z"
+        "tag": "v1.1.26",
+        "published_at": "2026-12-14T14:54:05Z"
       },
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
-      "name": "PraisonAI",
-      "full_name": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "stars": 10328,
-      "forks_count": 1911,
-      "open_issues_count": 143,
+      "name": "free-claude-code",
+      "full_name": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars": 80273,
+      "forks_count": 12462,
+      "open_issues_count": 371,
       "language": "Python",
-      "gem_score": 26.7,
-      "momentum_trend": 1.83,
-      "recent_commits": 539,
-      "merged_prs_count": 50,
-      "topics": [
-        "agents",
-        "ai",
-        "aiagents"
-      ],
+      "gem_score": 19.28,
+      "momentum_trend": 0.63,
+      "recent_commits": 8,
+      "merged_prs_count": 36,
+      "topics": [],
       "activity": [
-        523,
-        216,
-        143,
-        539
-      ],
-      "good_first_issues_url": "https://github.com/MervinPraison/PraisonAI/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-13T18:15:15Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v4.9.0",
-        "published_at": "2026-12-10T20:06:49Z"
-      },
-      "featured": true,
-      "maintenance_score": 18,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
-    },
-    {
-      "name": "ponytail",
-      "full_name": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 212158,
-      "forks_count": 12794,
-      "open_issues_count": 155,
-      "language": "JavaScript",
-      "gem_score": 24.33,
-      "momentum_trend": 23,
-      "recent_commits": 23,
-      "merged_prs_count": 26,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude"
-      ],
-      "activity": [
-        3,
-        0,
-        0,
-        23
-      ],
-      "good_first_issues_url": "https://github.com/DietrichGebert/ponytail/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-13T04:58:39Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v5.4.0",
-        "published_at": "2026-12-12T04:23:21Z"
-      },
-      "featured": true,
-      "maintenance_score": 0,
-      "bundle_size": 3573,
-      "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
-    },
-    {
-      "name": "Skald",
-      "full_name": "BuLEEto/Skald",
-      "description": "A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode.",
-      "url": "https://github.com/BuLEEto/Skald",
-      "stars": 214,
-      "forks_count": 18,
-      "open_issues_count": 0,
-      "language": "Odin",
-      "gem_score": 21.8,
-      "momentum_trend": 0.82,
-      "recent_commits": 3,
-      "merged_prs_count": 2,
-      "topics": [
-        "cross-platform",
-        "elm-architecture",
-        "gui"
-      ],
-      "activity": [
-        5,
-        2,
-        4,
-        3
-      ],
-      "good_first_issues_url": "https://github.com/BuLEEto/Skald/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-08T22:06:20Z",
-      "is_hype": false,
-      "license": "Zlib",
-      "latest_release": null,
-      "featured": false,
-      "maintenance_score": 6,
-      "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
-    },
-    {
-      "name": "karl2d",
-      "full_name": "karl-zylinski/karl2d",
-      "description": "Odin 2D game library. Beginner friendly and easy to modify.",
-      "url": "https://github.com/karl-zylinski/karl2d",
-      "stars": 749,
-      "forks_count": 67,
-      "open_issues_count": 26,
-      "language": "Odin",
-      "gem_score": 17.56,
-      "momentum_trend": 0.12,
-      "recent_commits": 1,
-      "merged_prs_count": 15,
-      "topics": [
-        "gamedev",
-        "odin",
-        "odin-lang"
-      ],
-      "activity": [
-        3,
-        9,
         14,
-        1
+        17,
+        7,
+        8
       ],
-      "good_first_issues_url": "https://github.com/karl-zylinski/karl2d/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/Alishahryar1/free-claude-code/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-08T03:21:41Z",
-      "is_hype": false,
-      "license": "Zlib",
+      "pushed_at": "2026-12-14T19:36:28Z",
+      "is_hype": true,
+      "license": "NOASSERTION",
       "latest_release": {
-        "tag": "beta-2026-12",
-        "published_at": "2026-12-01T21:03:27Z"
+        "tag": "v6.19.80",
+        "published_at": "2026-12-14T05:40:03Z"
       },
       "featured": false,
-      "maintenance_score": 8,
+      "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
+    },
+    {
+      "name": "libredesk",
+      "full_name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "stars": 5218,
+      "forks_count": 711,
+      "open_issues_count": 91,
+      "language": "Go",
+      "gem_score": 18.07,
+      "momentum_trend": 3,
+      "recent_commits": 28,
+      "merged_prs_count": 17,
+      "topics": [
+        "customer-support",
+        "helpdesk",
+        "ticketing-system"
+      ],
+      "activity": [
+        1,
+        4,
+        23,
+        28
+      ],
+      "good_first_issues_url": "https://github.com/abhinavxd/libredesk/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-14T13:27:35Z",
+      "is_hype": false,
+      "license": "AGPL-3.0",
+      "latest_release": {
+        "tag": "v2.10.0",
+        "published_at": "2026-12-02T18:11:08Z"
+      },
+      "featured": true,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "NuMojo",
@@ -281,7 +241,7 @@
       "forks_count": 30,
       "open_issues_count": 16,
       "language": "Mojo",
-      "gem_score": 17,
+      "gem_score": 16.99,
       "momentum_trend": 1.8,
       "recent_commits": 3,
       "merged_prs_count": 8,
@@ -305,23 +265,23 @@
         "published_at": "2026-10-25T14:25:22Z"
       },
       "featured": false,
-      "maintenance_score": 0,
+      "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "context-mode",
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 39243,
-      "forks_count": 2786,
-      "open_issues_count": 23,
+      "stars": 40710,
+      "forks_count": 2692,
+      "open_issues_count": 42,
       "language": "JavaScript",
-      "gem_score": 15.78,
-      "momentum_trend": 2.41,
-      "recent_commits": 135,
+      "gem_score": 15.75,
+      "momentum_trend": 2.16,
+      "recent_commits": 138,
       "merged_prs_count": 0,
       "topics": [
         "claude",
@@ -329,14 +289,14 @@
         "claude-code-plugins"
       ],
       "activity": [
-        54,
         47,
-        67,
-        135
+        47,
+        98,
+        138
       ],
       "good_first_issues_url": "https://github.com/mksglu/context-mode/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-13T21:39:25Z",
+      "pushed_at": "2026-12-15T09:25:19Z",
       "is_hype": true,
       "license": "NOASSERTION",
       "latest_release": {
@@ -347,21 +307,21 @@
       "maintenance_score": 999,
       "bundle_size": 738854,
       "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "ols",
       "full_name": "DanielGavin/ols",
       "description": "Language server for Odin",
       "url": "https://github.com/DanielGavin/ols",
-      "stars": 1258,
-      "forks_count": 210,
-      "open_issues_count": 117,
+      "stars": 1260,
+      "forks_count": 213,
+      "open_issues_count": 118,
       "language": "Odin",
-      "gem_score": 11.5,
-      "momentum_trend": 2.6,
-      "recent_commits": 13,
-      "merged_prs_count": 15,
+      "gem_score": 12.21,
+      "momentum_trend": 3.75,
+      "recent_commits": 20,
+      "merged_prs_count": 16,
       "topics": [
         "language-server",
         "odin",
@@ -370,12 +330,12 @@
       "activity": [
         9,
         2,
-        4,
-        13
+        5,
+        20
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-13T22:53:07Z",
+      "pushed_at": "2026-12-14T21:00:03Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": {
@@ -386,18 +346,18 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "no_gfx_api",
       "full_name": "leotmp/no_gfx_api",
       "description": null,
       "url": "https://github.com/leotmp/no_gfx_api",
-      "stars": 329,
+      "stars": 330,
       "forks_count": 22,
-      "open_issues_count": 6,
+      "open_issues_count": 7,
       "language": "Odin",
-      "gem_score": 10.29,
+      "gem_score": 10.27,
       "momentum_trend": 1.33,
       "recent_commits": 4,
       "merged_prs_count": 0,
@@ -415,21 +375,21 @@
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 82,
+      "maintenance_score": 83,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "shannon",
       "full_name": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
-      "stars": 53494,
-      "forks_count": 6454,
+      "stars": 54314,
+      "forks_count": 6649,
       "open_issues_count": 10,
       "language": "TypeScript",
-      "gem_score": 9.85,
+      "gem_score": 9.82,
       "momentum_trend": 0,
       "recent_commits": 0,
       "merged_prs_count": 15,
@@ -439,7 +399,7 @@
         "security-audit"
       ],
       "activity": [
-        9,
+        8,
         3,
         3,
         0
@@ -454,10 +414,10 @@
         "published_at": "2026-12-02T09:11:26Z"
       },
       "featured": true,
-      "maintenance_score": 18,
-      "bundle_size": 3355,
+      "maintenance_score": 19,
+      "bundle_size": 3357,
       "is_verified": true,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -465,12 +425,12 @@
       "description": "Learn GPU Programming in Mojo🔥 by Solving Puzzles",
       "url": "https://github.com/modular/mojo-gpu-puzzles",
       "stars": 452,
-      "forks_count": 394,
+      "forks_count": 395,
       "open_issues_count": 0,
       "language": "Mojo",
-      "gem_score": 9.23,
-      "momentum_trend": 0.72,
-      "recent_commits": 6,
+      "gem_score": 9.62,
+      "momentum_trend": 0.81,
+      "recent_commits": 7,
       "merged_prs_count": 0,
       "topics": [
         "mojo",
@@ -478,54 +438,53 @@
         "learn-by-doing"
       ],
       "activity": [
+        7,
+        11,
         8,
-        9,
-        8,
-        6
+        7
       ],
       "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-12T07:29:00Z",
+      "pushed_at": "2026-12-15T07:41:29Z",
       "is_hype": false,
       "license": "NOASSERTION",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 146,
+      "maintenance_score": 147,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
-      "name": "security-audit-skill",
-      "full_name": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 87114,
-      "forks_count": 6395,
-      "open_issues_count": 72,
-      "language": "JavaScript",
-      "gem_score": 8.9,
-      "momentum_trend": 1,
+      "name": "examples",
+      "full_name": "odin-lang/examples",
+      "description": "Examples of idiomatic Odin code",
+      "url": "https://github.com/odin-lang/examples",
+      "stars": 794,
+      "forks_count": 114,
+      "open_issues_count": 11,
+      "language": "Odin",
+      "gem_score": 7.26,
+      "momentum_trend": 0.43,
       "recent_commits": 2,
-      "merged_prs_count": 1,
+      "merged_prs_count": 6,
       "topics": [],
       "activity": [
+        1,
         0,
-        0,
-        0,
+        13,
         2
       ],
-      "good_first_issues_url": "https://github.com/cloudflare/security-audit-skill/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/odin-lang/examples/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-09T20:51:48Z",
-      "is_hype": true,
-      "license": "MIT",
+      "pushed_at": "2026-12-14T14:53:38Z",
+      "is_hype": false,
       "latest_release": null,
-      "featured": true,
-      "maintenance_score": 4,
+      "featured": false,
+      "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
       "name": "odin-http",
@@ -553,26 +512,26 @@
       ],
       "good_first_issues_url": "https://github.com/laytan/odin-http/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-13T08:44:24Z",
+      "pushed_at": "2026-12-14T09:14:32Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 22,
+      "maintenance_score": 23,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     },
     {
-      "name": "Kronos",
-      "full_name": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "stars": 49118,
-      "forks_count": 8206,
-      "open_issues_count": 223,
+      "name": "skills",
+      "full_name": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "url": "https://github.com/openai/skills",
+      "stars": 30079,
+      "forks_count": 2242,
+      "open_issues_count": 99,
       "language": "Python",
-      "gem_score": 1.71,
+      "gem_score": 2.26,
       "momentum_trend": 0,
       "recent_commits": 0,
       "merged_prs_count": 0,
@@ -583,17 +542,16 @@
         0,
         0
       ],
-      "good_first_issues_url": "https://github.com/shiyu-coder/Kronos/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/openai/skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-04-13T12:38:49Z",
+      "pushed_at": "2026-10-28T17:31:41Z",
       "is_hype": false,
-      "license": "MIT",
       "latest_release": null,
-      "featured": false,
-      "maintenance_score": 468,
+      "featured": true,
+      "maintenance_score": 999,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-14T03:10:09.362Z"
+      "first_seen": "2026-12-15T09:26:06.236Z"
     }
   ]
 }
