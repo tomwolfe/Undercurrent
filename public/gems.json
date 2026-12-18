@@ -1,98 +1,20 @@
 {
-  "last_mined": "2026-12-18T03:57:40.445Z",
-  "count": 15,
+  "last_mined": "2026-12-18T17:27:50.058Z",
+  "count": 17,
   "gems": [
-    {
-      "name": "rusty-teams",
-      "full_name": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "stars": 3099,
-      "forks_count": 330,
-      "open_issues_count": 209,
-      "language": "Rust",
-      "gem_score": 68.98,
-      "momentum_trend": 4.24,
-      "recent_commits": 308,
-      "merged_prs_count": 50,
-      "topics": [
-        "artcraft",
-        "gpui",
-        "ms-teams"
-      ],
-      "activity": [
-        50,
-        80,
-        88,
-        308
-      ],
-      "good_first_issues_url": "https://github.com/danieldaeschle/rusty-teams/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-18T03:13:59Z",
-      "is_hype": false,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v0.10.1",
-        "published_at": "2026-12-16T08:28:43Z"
-      },
-      "featured": true,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
-    },
-    {
-      "name": "Decepticon",
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 19325,
-      "forks_count": 3260,
-      "open_issues_count": 44,
-      "language": "Python",
-      "gem_score": 29.17,
-      "momentum_trend": 9.2,
-      "recent_commits": 184,
-      "merged_prs_count": 50,
-      "topics": [
-        "agent",
-        "ai",
-        "cybersecurity"
-      ],
-      "activity": [
-        0,
-        0,
-        60,
-        184
-      ],
-      "good_first_issues_url": "https://github.com/BitterSecurity/Decepticon/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-18T03:17:55Z",
-      "is_hype": true,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v2.2.2",
-        "published_at": "2026-10-28T05:56:43Z"
-      },
-      "featured": false,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
-    },
     {
       "name": "gemini-skills",
       "full_name": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 6092,
-      "forks_count": 648,
-      "open_issues_count": 7,
+      "stars": 6464,
+      "forks_count": 670,
+      "open_issues_count": 8,
       "language": "Python",
-      "gem_score": 23.18,
-      "momentum_trend": 5.79,
-      "recent_commits": 27,
-      "merged_prs_count": 12,
+      "gem_score": 23.89,
+      "momentum_trend": 6.43,
+      "recent_commits": 30,
+      "merged_prs_count": 14,
       "topics": [
         "gemini",
         "gemini-api",
@@ -102,11 +24,11 @@
         0,
         2,
         12,
-        27
+        30
       ],
       "good_first_issues_url": "https://github.com/google-gemini/gemini-skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-17T10:10:29Z",
+      "pushed_at": "2026-12-18T16:38:38Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": null,
@@ -114,7 +36,46 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
+    },
+    {
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 10395,
+      "forks_count": 879,
+      "open_issues_count": 0,
+      "language": "Rust",
+      "gem_score": 22.81,
+      "momentum_trend": 2.04,
+      "recent_commits": 275,
+      "merged_prs_count": 50,
+      "topics": [
+        "local-first",
+        "notetaking",
+        "open-source"
+      ],
+      "activity": [
+        52,
+        149,
+        204,
+        275
+      ],
+      "good_first_issues_url": "https://github.com/fastrepl/anarlog/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-18T16:21:18Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "desktop_v2.0.19",
+        "published_at": "2026-12-17T12:59:49Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "Skald",
@@ -125,7 +86,7 @@
       "forks_count": 18,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 21.57,
+      "gem_score": 21.55,
       "momentum_trend": 1,
       "recent_commits": 3,
       "merged_prs_count": 2,
@@ -147,10 +108,123 @@
       "license": "Zlib",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 10,
+      "maintenance_score": 11,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
+    },
+    {
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 3661,
+      "forks_count": 258,
+      "open_issues_count": 2,
+      "language": "TypeScript",
+      "gem_score": 21.17,
+      "momentum_trend": 0.72,
+      "recent_commits": 25,
+      "merged_prs_count": 1,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills"
+      ],
+      "activity": [
+        96,
+        8,
+        0,
+        25
+      ],
+      "good_first_issues_url": "https://github.com/Leonxlnx/cinetic/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-16T16:54:37Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v3.0.0",
+        "published_at": "2026-12-16T15:27:17Z"
+      },
+      "featured": false,
+      "maintenance_score": 19,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-18T17:21:18.845Z"
+    },
+    {
+      "name": "unitycatalog",
+      "full_name": "unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "stars": 3862,
+      "forks_count": 748,
+      "open_issues_count": 333,
+      "language": "Java",
+      "gem_score": 20.72,
+      "momentum_trend": 3.07,
+      "recent_commits": 127,
+      "merged_prs_count": 50,
+      "topics": [
+        "apache-iceberg",
+        "apache-spark",
+        "catalog-managed-tables"
+      ],
+      "activity": [
+        31,
+        50,
+        43,
+        127
+      ],
+      "good_first_issues_url": "https://github.com/unitycatalog/unitycatalog/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-18T08:39:51Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v0.8.0",
+        "published_at": "2026-12-10T21:26:58Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-18T17:21:18.845Z"
+    },
+    {
+      "name": "php-src",
+      "full_name": "php/php-src",
+      "description": "The PHP Interpreter",
+      "url": "https://github.com/php/php-src",
+      "stars": 41958,
+      "forks_count": 8562,
+      "open_issues_count": 1131,
+      "language": "C",
+      "gem_score": 20.18,
+      "momentum_trend": 0.69,
+      "recent_commits": 224,
+      "merged_prs_count": 50,
+      "topics": [],
+      "activity": [
+        315,
+        392,
+        261,
+        224
+      ],
+      "good_first_issues_url": "https://github.com/php/php-src/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-18T14:56:16Z",
+      "is_hype": false,
+      "license": "BSD-3-Clause",
+      "latest_release": {
+        "tag": "php-8.6.1",
+        "published_at": "2026-12-17T21:48:10Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "NuMojo",
@@ -161,9 +235,9 @@
       "forks_count": 30,
       "open_issues_count": 17,
       "language": "Mojo",
-      "gem_score": 17.63,
-      "momentum_trend": 1.8,
-      "recent_commits": 3,
+      "gem_score": 18.54,
+      "momentum_trend": 3,
+      "recent_commits": 5,
       "merged_prs_count": 10,
       "topics": [
         "mathematics",
@@ -173,11 +247,11 @@
         3,
         0,
         2,
-        3
+        5
       ],
       "good_first_issues_url": "https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": true,
-      "pushed_at": "2026-12-18T01:56:07Z",
+      "pushed_at": "2026-12-18T16:13:23Z",
       "is_hype": false,
       "license": "Apache-2.0",
       "latest_release": {
@@ -188,31 +262,31 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "skills",
       "full_name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 351043,
-      "forks_count": 29761,
-      "open_issues_count": 192,
+      "stars": 351801,
+      "forks_count": 29827,
+      "open_issues_count": 190,
       "language": "Shell",
-      "gem_score": 16.25,
-      "momentum_trend": 1.12,
-      "recent_commits": 16,
+      "gem_score": 16.13,
+      "momentum_trend": 1,
+      "recent_commits": 15,
       "merged_prs_count": 49,
       "topics": [],
       "activity": [
-        7,
-        13,
-        23,
-        16
+        10,
+        20,
+        15,
+        15
       ],
       "good_first_issues_url": "https://github.com/mattpocock/skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-17T12:00:34Z",
+      "pushed_at": "2026-12-18T14:01:40Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -223,18 +297,18 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "plugins",
       "full_name": "openai/plugins",
       "description": "OpenAI Plugins",
       "url": "https://github.com/openai/plugins",
-      "stars": 11406,
-      "forks_count": 1347,
+      "stars": 11887,
+      "forks_count": 1397,
       "open_issues_count": 0,
       "language": "JavaScript",
-      "gem_score": 15.61,
+      "gem_score": 15.53,
       "momentum_trend": 6,
       "recent_commits": 4,
       "merged_prs_count": 7,
@@ -254,46 +328,46 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
-      "name": "fiber",
-      "full_name": "gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "url": "https://github.com/gofiber/fiber",
-      "stars": 41012,
-      "forks_count": 2251,
-      "open_issues_count": 15,
-      "language": "Go",
-      "gem_score": 13.03,
-      "momentum_trend": 1.06,
-      "recent_commits": 300,
-      "merged_prs_count": 32,
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 340279,
+      "forks_count": 30292,
+      "open_issues_count": 170,
+      "language": "Shell",
+      "gem_score": 14.28,
+      "momentum_trend": 1,
+      "recent_commits": 1,
+      "merged_prs_count": 26,
       "topics": [
-        "go",
-        "golang",
-        "fiber"
+        "ai",
+        "brainstorming",
+        "coding"
       ],
       "activity": [
-        437,
-        138,
-        276,
-        300
+        0,
+        0,
+        0,
+        1
       ],
-      "good_first_issues_url": "https://github.com/gofiber/fiber/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/obra/superpowers/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-17T21:38:51Z",
-      "is_hype": false,
+      "pushed_at": "2026-12-18T01:26:20Z",
+      "is_hype": true,
       "license": "MIT",
       "latest_release": {
-        "tag": "v3.8.0",
-        "published_at": "2026-12-14T12:00:01Z"
+        "tag": "v7.1.0",
+        "published_at": "2026-12-12T00:03:32Z"
       },
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "ols",
@@ -304,9 +378,9 @@
       "forks_count": 214,
       "open_issues_count": 119,
       "language": "Odin",
-      "gem_score": 12.52,
-      "momentum_trend": 2.63,
-      "recent_commits": 21,
+      "gem_score": 12.45,
+      "momentum_trend": 2.4,
+      "recent_commits": 20,
       "merged_prs_count": 18,
       "topics": [
         "language-server",
@@ -316,8 +390,8 @@
       "activity": [
         9,
         3,
-        12,
-        21
+        13,
+        20
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -329,18 +403,54 @@
         "published_at": "2026-12-07T23:42:30Z"
       },
       "featured": false,
-      "maintenance_score": 1,
+      "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
+    },
+    {
+      "name": "mojo-gpu-puzzles",
+      "full_name": "modular/mojo-gpu-puzzles",
+      "description": "Learn GPU Programming in Mojo🔥 by Solving Puzzles",
+      "url": "https://github.com/modular/mojo-gpu-puzzles",
+      "stars": 454,
+      "forks_count": 396,
+      "open_issues_count": 0,
+      "language": "Mojo",
+      "gem_score": 10.52,
+      "momentum_trend": 1.25,
+      "recent_commits": 10,
+      "merged_prs_count": 0,
+      "topics": [
+        "mojo",
+        "gpu",
+        "learn-by-doing"
+      ],
+      "activity": [
+        10,
+        10,
+        4,
+        10
+      ],
+      "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-18T11:46:37Z",
+      "is_hype": false,
+      "license": "NOASSERTION",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 150,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "openpilot",
       "full_name": "commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "url": "https://github.com/commaai/openpilot",
-      "stars": 65432,
-      "forks_count": 11585,
+      "stars": 65724,
+      "forks_count": 11607,
       "open_issues_count": 80,
       "language": "Python",
       "gem_score": 10.44,
@@ -353,14 +463,14 @@
         "advanced-driver-assistance-systems"
       ],
       "activity": [
-        29,
-        59,
-        32,
+        28,
+        60,
+        31,
         4
       ],
       "good_first_issues_url": "https://github.com/commaai/openpilot/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-18T03:10:23Z",
+      "pushed_at": "2026-12-18T15:58:43Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": {
@@ -371,43 +481,7 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-18T03:51:42.489Z"
-    },
-    {
-      "name": "mojo-gpu-puzzles",
-      "full_name": "modular/mojo-gpu-puzzles",
-      "description": "Learn GPU Programming in Mojo🔥 by Solving Puzzles",
-      "url": "https://github.com/modular/mojo-gpu-puzzles",
-      "stars": 454,
-      "forks_count": 396,
-      "open_issues_count": 0,
-      "language": "Mojo",
-      "gem_score": 10.25,
-      "momentum_trend": 1.13,
-      "recent_commits": 9,
-      "merged_prs_count": 0,
-      "topics": [
-        "mojo",
-        "gpu",
-        "learn-by-doing"
-      ],
-      "activity": [
-        9,
-        10,
-        5,
-        9
-      ],
-      "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-17T20:30:45Z",
-      "is_hype": false,
-      "license": "NOASSERTION",
-      "latest_release": null,
-      "featured": false,
-      "maintenance_score": 150,
-      "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "no_gfx_api",
@@ -418,7 +492,7 @@
       "forks_count": 22,
       "open_issues_count": 6,
       "language": "Odin",
-      "gem_score": 10.23,
+      "gem_score": 10.22,
       "momentum_trend": 1.71,
       "recent_commits": 4,
       "merged_prs_count": 0,
@@ -436,17 +510,17 @@
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 86,
+      "maintenance_score": 87,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "examples",
       "full_name": "odin-lang/examples",
       "description": "Examples of idiomatic Odin code",
       "url": "https://github.com/odin-lang/examples",
-      "stars": 796,
+      "stars": 797,
       "forks_count": 114,
       "open_issues_count": 11,
       "language": "Odin",
@@ -467,10 +541,10 @@
       "is_hype": false,
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 2,
+      "maintenance_score": 3,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "odin-http",
@@ -503,19 +577,19 @@
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 26,
+      "maintenance_score": 27,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     },
     {
       "name": "claude-code-best-practice",
       "full_name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 72686,
-      "forks_count": 7106,
-      "open_issues_count": 13,
+      "stars": 73275,
+      "forks_count": 7133,
+      "open_issues_count": 15,
       "language": "HTML",
       "gem_score": 4.12,
       "momentum_trend": 0.89,
@@ -528,21 +602,21 @@
       ],
       "activity": [
         62,
-        72,
-        76,
+        75,
+        73,
         62
       ],
       "good_first_issues_url": "https://github.com/shanraisshan/claude-code-best-practice/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-18T03:32:01Z",
+      "pushed_at": "2026-12-18T06:33:30Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 36,
+      "maintenance_score": 37,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-18T03:51:42.489Z"
+      "first_seen": "2026-12-18T17:21:18.845Z"
     }
   ]
 }
