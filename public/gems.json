@@ -1,5 +1,5 @@
 {
-  "last_mined": "2026-12-20T16:51:57.437Z",
+  "last_mined": "2026-12-21T03:58:44.293Z",
   "count": 16,
   "gems": [
     {
@@ -7,13 +7,13 @@
       "full_name": "HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "stars": 672,
-      "forks_count": 301,
-      "open_issues_count": 27,
+      "stars": 903,
+      "forks_count": 334,
+      "open_issues_count": 28,
       "language": "JavaScript",
-      "gem_score": 48.2,
-      "momentum_trend": 5.69,
-      "recent_commits": 961,
+      "gem_score": 46.08,
+      "momentum_trend": 5.29,
+      "recent_commits": 959,
       "merged_prs_count": 50,
       "topics": [
         "deterministic-search",
@@ -23,12 +23,12 @@
       "activity": [
         87,
         70,
-        350,
-        961
+        387,
+        959
       ],
       "good_first_issues_url": "https://github.com/HiveForensics-AI/knolo-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": true,
-      "pushed_at": "2026-12-20T16:18:34Z",
+      "pushed_at": "2026-12-20T22:06:20Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": {
@@ -39,18 +39,18 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "GNM",
       "full_name": "google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "url": "https://github.com/google/GNM",
-      "stars": 3797,
-      "forks_count": 356,
-      "open_issues_count": 15,
+      "stars": 4546,
+      "forks_count": 404,
+      "open_issues_count": 17,
       "language": "Python",
-      "gem_score": 35.95,
+      "gem_score": 35.15,
       "momentum_trend": 8.35,
       "recent_commits": 64,
       "merged_prs_count": 50,
@@ -72,23 +72,23 @@
       "license": "Apache-2.0",
       "latest_release": null,
       "featured": true,
-      "maintenance_score": 0,
+      "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "jcode",
       "full_name": "1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": 22930,
-      "forks_count": 2711,
-      "open_issues_count": 774,
+      "stars": 23140,
+      "forks_count": 2734,
+      "open_issues_count": 775,
       "language": "Rust",
-      "gem_score": 33.71,
-      "momentum_trend": 2.69,
-      "recent_commits": 707,
+      "gem_score": 33.79,
+      "momentum_trend": 2.88,
+      "recent_commits": 750,
       "merged_prs_count": 2,
       "topics": [
         "ai",
@@ -96,14 +96,14 @@
         "cli"
       ],
       "activity": [
-        108,
-        294,
-        387,
-        707
+        127,
+        330,
+        325,
+        750
       ],
       "good_first_issues_url": "https://github.com/1jehuang/jcode/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": true,
-      "pushed_at": "2026-12-20T16:33:33Z",
+      "pushed_at": "2026-12-21T03:27:18Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -114,20 +114,20 @@
       "maintenance_score": 14,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "agentic-awesome-skills",
       "full_name": "sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 52564,
-      "forks_count": 7634,
-      "open_issues_count": 1,
+      "stars": 52916,
+      "forks_count": 7650,
+      "open_issues_count": 4,
       "language": "Python",
-      "gem_score": 25.1,
-      "momentum_trend": 0.76,
-      "recent_commits": 72,
+      "gem_score": 25.13,
+      "momentum_trend": 0.78,
+      "recent_commits": 74,
       "merged_prs_count": 50,
       "topics": [
         "agentic-skills",
@@ -137,12 +137,12 @@
       "activity": [
         54,
         158,
-        72,
-        72
+        74,
+        74
       ],
       "good_first_issues_url": "https://github.com/sickn33/agentic-awesome-skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-20T16:38:55Z",
+      "pushed_at": "2026-12-20T21:30:14Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -153,7 +153,7 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "Skald",
@@ -161,10 +161,10 @@
       "description": "A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode.",
       "url": "https://github.com/BuLEEto/Skald",
       "stars": 219,
-      "forks_count": 18,
+      "forks_count": 19,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 25.05,
+      "gem_score": 25.02,
       "momentum_trend": 2.33,
       "recent_commits": 7,
       "merged_prs_count": 2,
@@ -189,20 +189,20 @@
       "maintenance_score": 13,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "anarlog",
       "full_name": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
-      "stars": 11488,
-      "forks_count": 920,
+      "stars": 11911,
+      "forks_count": 942,
       "open_issues_count": 0,
       "language": "Rust",
-      "gem_score": 22.34,
-      "momentum_trend": 1.4,
-      "recent_commits": 246,
+      "gem_score": 22.19,
+      "momentum_trend": 1.3,
+      "recent_commits": 237,
       "merged_prs_count": 50,
       "topics": [
         "local-first",
@@ -210,14 +210,14 @@
         "open-source"
       ],
       "activity": [
-        67,
-        141,
-        319,
-        246
+        73,
+        130,
+        346,
+        237
       ],
       "good_first_issues_url": "https://github.com/fastrepl/anarlog/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-20T16:37:02Z",
+      "pushed_at": "2026-12-21T03:29:53Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -228,20 +228,20 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "ag-ui",
       "full_name": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "stars": 23210,
-      "forks_count": 2058,
-      "open_issues_count": 377,
+      "stars": 23442,
+      "forks_count": 2068,
+      "open_issues_count": 379,
       "language": "TypeScript",
-      "gem_score": 22.05,
-      "momentum_trend": 0.87,
-      "recent_commits": 91,
+      "gem_score": 22.17,
+      "momentum_trend": 0.94,
+      "recent_commits": 99,
       "merged_prs_count": 49,
       "topics": [
         "ag-ui-protocol",
@@ -249,75 +249,36 @@
         "agent-ui"
       ],
       "activity": [
-        49,
-        193,
-        73,
-        91
+        53,
+        190,
+        72,
+        99
       ],
       "good_first_issues_url": "https://github.com/ag-ui-protocol/ag-ui/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-20T07:29:59Z",
+      "pushed_at": "2026-12-20T23:47:20Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
-        "tag": "release/2026-12-18",
-        "published_at": "2026-12-18T08:19:48Z"
+        "tag": "release/2026-12-20",
+        "published_at": "2026-12-20T23:47:21Z"
       },
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
-    },
-    {
-      "name": "cinetic",
-      "full_name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "stars": 6383,
-      "forks_count": 423,
-      "open_issues_count": 3,
-      "language": "TypeScript",
-      "gem_score": 20.51,
-      "momentum_trend": 0.53,
-      "recent_commits": 16,
-      "merged_prs_count": 2,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills"
-      ],
-      "activity": [
-        80,
-        0,
-        11,
-        16
-      ],
-      "good_first_issues_url": "https://github.com/Leonxlnx/cinetic/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-19T21:40:49Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v3.0.0",
-        "published_at": "2026-12-16T15:27:17Z"
-      },
-      "featured": false,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "ds4",
       "full_name": "antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "url": "https://github.com/antirez/ds4",
-      "stars": 24984,
-      "forks_count": 2456,
+      "stars": 25097,
+      "forks_count": 2461,
       "open_issues_count": 346,
       "language": "C",
-      "gem_score": 19.02,
+      "gem_score": 19,
       "momentum_trend": 4.63,
       "recent_commits": 71,
       "merged_prs_count": 2,
@@ -335,10 +296,49 @@
       "license": "MIT",
       "latest_release": null,
       "featured": true,
-      "maintenance_score": 4,
+      "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
+    },
+    {
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 7199,
+      "forks_count": 469,
+      "open_issues_count": 3,
+      "language": "TypeScript",
+      "gem_score": 18.64,
+      "momentum_trend": 0.36,
+      "recent_commits": 10,
+      "merged_prs_count": 2,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills"
+      ],
+      "activity": [
+        67,
+        0,
+        17,
+        10
+      ],
+      "good_first_issues_url": "https://github.com/Leonxlnx/cinetic/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-19T21:40:49Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v3.0.0",
+        "published_at": "2026-12-16T15:27:17Z"
+      },
+      "featured": false,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "NuMojo",
@@ -376,7 +376,7 @@
       "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "ols",
@@ -387,10 +387,10 @@
       "forks_count": 214,
       "open_issues_count": 117,
       "language": "Odin",
-      "gem_score": 12.36,
-      "momentum_trend": 2,
-      "recent_commits": 16,
-      "merged_prs_count": 20,
+      "gem_score": 12.06,
+      "momentum_trend": 1.8,
+      "recent_commits": 15,
+      "merged_prs_count": 18,
       "topics": [
         "language-server",
         "odin",
@@ -398,9 +398,9 @@
       ],
       "activity": [
         2,
-        3,
+        4,
         19,
-        16
+        15
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -412,10 +412,10 @@
         "published_at": "2026-12-07T23:42:30Z"
       },
       "featured": false,
-      "maintenance_score": 1,
+      "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -423,7 +423,7 @@
       "description": "Learn GPU Programming in Mojo🔥 by Solving Puzzles",
       "url": "https://github.com/modular/mojo-gpu-puzzles",
       "stars": 454,
-      "forks_count": 396,
+      "forks_count": 397,
       "open_issues_count": 0,
       "language": "Mojo",
       "gem_score": 9.91,
@@ -448,17 +448,17 @@
       "license": "NOASSERTION",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 152,
+      "maintenance_score": 153,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "examples",
       "full_name": "odin-lang/examples",
       "description": "Examples of idiomatic Odin code",
       "url": "https://github.com/odin-lang/examples",
-      "stars": 797,
+      "stars": 798,
       "forks_count": 114,
       "open_issues_count": 11,
       "language": "Odin",
@@ -469,8 +469,8 @@
       "topics": [],
       "activity": [
         0,
-        12,
-        2,
+        13,
+        1,
         4
       ],
       "good_first_issues_url": "https://github.com/odin-lang/examples/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
@@ -482,7 +482,7 @@
       "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "odin-http",
@@ -493,7 +493,7 @@
       "forks_count": 59,
       "open_issues_count": 15,
       "language": "Odin",
-      "gem_score": 5.83,
+      "gem_score": 5.82,
       "momentum_trend": 0,
       "recent_commits": 0,
       "merged_prs_count": 2,
@@ -510,7 +510,7 @@
       ],
       "good_first_issues_url": "https://github.com/laytan/odin-http/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-19T23:12:27Z",
+      "pushed_at": "2026-12-20T23:20:33Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": null,
@@ -518,15 +518,15 @@
       "maintenance_score": 29,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "harness2",
       "full_name": "google-research/harness2",
       "description": "No description available.",
       "url": "https://github.com/google-research/harness2",
-      "stars": 30691,
-      "forks_count": 3062,
+      "stars": 31076,
+      "forks_count": 3088,
       "open_issues_count": 57,
       "language": "Python",
       "gem_score": 3.49,
@@ -547,18 +547,18 @@
       "license": "Apache-2.0",
       "latest_release": null,
       "featured": true,
-      "maintenance_score": 48,
+      "maintenance_score": 49,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     },
     {
       "name": "Claude-Red",
       "full_name": "SnailSploit/Claude-Red",
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "url": "https://github.com/SnailSploit/Claude-Red",
-      "stars": 12810,
-      "forks_count": 1836,
+      "stars": 13051,
+      "forks_count": 1849,
       "open_issues_count": 13,
       "language": "Python",
       "gem_score": 2.64,
@@ -589,7 +589,7 @@
       "maintenance_score": 33,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-20T16:46:57.030Z"
+      "first_seen": "2026-12-21T03:52:50.948Z"
     }
   ]
 }
