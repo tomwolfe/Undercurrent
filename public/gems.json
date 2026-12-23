@@ -1,53 +1,53 @@
 {
-  "last_mined": "2026-12-23T04:48:18.135Z",
-  "count": 14,
+  "last_mined": "2026-12-23T18:42:54.602Z",
+  "count": 13,
   "gems": [
     {
       "name": "NOCA",
       "full_name": "NVIDIA/NOCA",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "url": "https://github.com/NVIDIA/NOCA",
-      "stars": 9247,
-      "forks_count": 808,
-      "open_issues_count": 67,
+      "stars": 10788,
+      "forks_count": 893,
+      "open_issues_count": 83,
       "language": "Python",
-      "gem_score": 38.23,
-      "momentum_trend": 12,
-      "recent_commits": 84,
+      "gem_score": 37.39,
+      "momentum_trend": 9.12,
+      "recent_commits": 79,
       "merged_prs_count": 32,
       "topics": [],
       "activity": [
         0,
         3,
-        18,
-        84
+        23,
+        79
       ],
       "good_first_issues_url": "https://github.com/NVIDIA/NOCA/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T04:42:27Z",
+      "pushed_at": "2026-12-23T04:48:08Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": {
-        "tag": "v0.0.1",
-        "published_at": "2026-12-16T19:56:04Z"
+        "tag": "v0.0.2",
+        "published_at": "2026-12-23T04:48:08Z"
       },
       "featured": true,
-      "maintenance_score": 0,
+      "maintenance_score": 6,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "GNM",
       "full_name": "google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "url": "https://github.com/google/GNM",
-      "stars": 8390,
-      "forks_count": 756,
-      "open_issues_count": 18,
+      "stars": 8867,
+      "forks_count": 793,
+      "open_issues_count": 17,
       "language": "Python",
-      "gem_score": 33.03,
-      "momentum_trend": 8.76,
+      "gem_score": 32.79,
+      "momentum_trend": 9.52,
       "recent_commits": 73,
       "merged_prs_count": 50,
       "topics": [
@@ -56,9 +56,9 @@
         "parametric-model"
       ],
       "activity": [
-        7,
+        6,
         11,
-        7,
+        6,
         73
       ],
       "good_first_issues_url": "https://github.com/google/GNM/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
@@ -71,20 +71,20 @@
       "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "Vibe-Trading",
       "full_name": "HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 42566,
-      "forks_count": 6762,
-      "open_issues_count": 40,
+      "stars": 43036,
+      "forks_count": 6788,
+      "open_issues_count": 42,
       "language": "Python",
-      "gem_score": 30.23,
-      "momentum_trend": 0.64,
-      "recent_commits": 114,
+      "gem_score": 29.94,
+      "momentum_trend": 0.56,
+      "recent_commits": 104,
       "merged_prs_count": 45,
       "topics": [
         "backtesting",
@@ -92,14 +92,14 @@
         "quantitative-finance"
       ],
       "activity": [
-        226,
-        67,
-        245,
-        114
+        213,
+        91,
+        249,
+        104
       ],
       "good_first_issues_url": "https://github.com/HKUDS/Vibe-Trading/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T03:35:59Z",
+      "pushed_at": "2026-12-23T16:32:58Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -107,49 +107,10 @@
         "published_at": "2026-12-18T19:47:58Z"
       },
       "featured": true,
-      "maintenance_score": 3,
+      "maintenance_score": 4,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
-    },
-    {
-      "name": "agentic-awesome-skills",
-      "full_name": "sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 54290,
-      "forks_count": 7783,
-      "open_issues_count": 0,
-      "language": "Python",
-      "gem_score": 25.64,
-      "momentum_trend": 1.06,
-      "recent_commits": 100,
-      "merged_prs_count": 50,
-      "topics": [
-        "agentic-skills",
-        "ai-agents",
-        "antigravity"
-      ],
-      "activity": [
-        85,
-        134,
-        63,
-        100
-      ],
-      "good_first_issues_url": "https://github.com/sickn33/agentic-awesome-skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T01:33:12Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v23.1.0",
-        "published_at": "2026-12-22T18:34:57Z"
-      },
-      "featured": false,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "Skald",
@@ -160,9 +121,9 @@
       "forks_count": 19,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 24.92,
-      "momentum_trend": 3,
-      "recent_commits": 7,
+      "gem_score": 24.19,
+      "momentum_trend": 2.25,
+      "recent_commits": 6,
       "merged_prs_count": 2,
       "topics": [
         "cross-platform",
@@ -172,8 +133,8 @@
       "activity": [
         1,
         6,
-        0,
-        7
+        1,
+        6
       ],
       "good_first_issues_url": "https://github.com/BuLEEto/Skald/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -182,24 +143,24 @@
       "license": "Zlib",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 15,
+      "maintenance_score": 16,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "OpenHack",
       "full_name": "openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "url": "https://github.com/openhackai/OpenHack",
-      "stars": 5140,
-      "forks_count": 797,
+      "stars": 5636,
+      "forks_count": 842,
       "open_issues_count": 29,
       "language": "TypeScript",
-      "gem_score": 23.88,
+      "gem_score": 22.55,
       "momentum_trend": 5.25,
       "recent_commits": 7,
-      "merged_prs_count": 10,
+      "merged_prs_count": 8,
       "topics": [
         "agents",
         "llm",
@@ -213,7 +174,7 @@
       ],
       "good_first_issues_url": "https://github.com/openhackai/OpenHack/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-22T22:29:38Z",
+      "pushed_at": "2026-12-23T11:02:43Z",
       "is_hype": false,
       "license": "AGPL-3.0",
       "latest_release": {
@@ -224,20 +185,20 @@
       "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "skills",
       "full_name": "google/skills",
       "description": "Agent Skills for Google products and technologies",
       "url": "https://github.com/google/skills",
-      "stars": 26796,
-      "forks_count": 2234,
-      "open_issues_count": 56,
+      "stars": 27085,
+      "forks_count": 2256,
+      "open_issues_count": 55,
       "language": "Python",
-      "gem_score": 18.48,
-      "momentum_trend": 0.93,
-      "recent_commits": 38,
+      "gem_score": 18.08,
+      "momentum_trend": 0.79,
+      "recent_commits": 33,
       "merged_prs_count": 3,
       "topics": [
         "google",
@@ -245,22 +206,22 @@
         "skills"
       ],
       "activity": [
-        26,
-        46,
-        51,
-        38
+        25,
+        47,
+        54,
+        33
       ],
       "good_first_issues_url": "https://github.com/google/skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T02:03:06Z",
+      "pushed_at": "2026-12-23T16:03:45Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": null,
       "featured": true,
-      "maintenance_score": 4,
+      "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "NuMojo",
@@ -272,7 +233,7 @@
       "open_issues_count": 17,
       "language": "Mojo",
       "gem_score": 17.79,
-      "momentum_trend": 2.4,
+      "momentum_trend": 4,
       "recent_commits": 4,
       "merged_prs_count": 9,
       "topics": [
@@ -280,7 +241,7 @@
         "numerical-analysis"
       ],
       "activity": [
-        2,
+        0,
         0,
         3,
         4
@@ -295,22 +256,22 @@
         "published_at": "2026-10-25T14:25:22Z"
       },
       "featured": false,
-      "maintenance_score": 4,
+      "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "garak",
       "full_name": "NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "url": "https://github.com/NVIDIA/garak",
-      "stars": 12605,
-      "forks_count": 1880,
-      "open_issues_count": 370,
+      "stars": 12850,
+      "forks_count": 1896,
+      "open_issues_count": 373,
       "language": "Python",
-      "gem_score": 17.72,
-      "momentum_trend": 0.59,
+      "gem_score": 17.68,
+      "momentum_trend": 0.65,
       "recent_commits": 23,
       "merged_prs_count": 49,
       "topics": [
@@ -319,7 +280,7 @@
         "llm-security"
       ],
       "activity": [
-        55,
+        44,
         45,
         17,
         23
@@ -337,7 +298,7 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "karl2d",
@@ -348,7 +309,7 @@
       "forks_count": 67,
       "open_issues_count": 28,
       "language": "Odin",
-      "gem_score": 16.77,
+      "gem_score": 16.76,
       "momentum_trend": 0.14,
       "recent_commits": 1,
       "merged_prs_count": 13,
@@ -376,21 +337,21 @@
       "maintenance_score": 17,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "3FS",
       "full_name": "deepseek-ai/3FS",
       "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "url": "https://github.com/deepseek-ai/3FS",
-      "stars": 12229,
-      "forks_count": 1295,
-      "open_issues_count": 144,
+      "stars": 12478,
+      "forks_count": 1311,
+      "open_issues_count": 141,
       "language": "C++",
-      "gem_score": 11.44,
+      "gem_score": 12.44,
       "momentum_trend": 1,
-      "recent_commits": 4,
-      "merged_prs_count": 11,
+      "recent_commits": 6,
+      "merged_prs_count": 13,
       "topics": [
         "distributed-file-system",
         "kvcache",
@@ -400,19 +361,19 @@
         0,
         0,
         0,
-        4
+        6
       ],
       "good_first_issues_url": "https://github.com/deepseek-ai/3FS/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-21T10:01:44Z",
+      "pushed_at": "2026-12-23T07:09:17Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": null,
       "featured": true,
-      "maintenance_score": 1,
+      "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "ols",
@@ -423,9 +384,9 @@
       "forks_count": 215,
       "open_issues_count": 117,
       "language": "Odin",
-      "gem_score": 11,
-      "momentum_trend": 0.79,
-      "recent_commits": 9,
+      "gem_score": 10.68,
+      "momentum_trend": 0.58,
+      "recent_commits": 7,
       "merged_prs_count": 15,
       "topics": [
         "language-server",
@@ -433,10 +394,10 @@
         "lsp"
       ],
       "activity": [
-        2,
-        5,
-        27,
-        9
+        3,
+        9,
+        24,
+        7
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -451,7 +412,7 @@
       "maintenance_score": 4,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -462,9 +423,9 @@
       "forks_count": 397,
       "open_issues_count": 0,
       "language": "Mojo",
-      "gem_score": 9.89,
-      "momentum_trend": 1,
-      "recent_commits": 8,
+      "gem_score": 9.54,
+      "momentum_trend": 0.91,
+      "recent_commits": 7,
       "merged_prs_count": 0,
       "topics": [
         "mojo",
@@ -473,9 +434,9 @@
       ],
       "activity": [
         9,
+        6,
         8,
-        7,
-        8
+        7
       ],
       "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -487,16 +448,16 @@
       "maintenance_score": 155,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     },
     {
       "name": "harness2",
       "full_name": "google-research/harness2",
       "description": "No description available.",
       "url": "https://github.com/google-research/harness2",
-      "stars": 32569,
-      "forks_count": 3215,
-      "open_issues_count": 59,
+      "stars": 32963,
+      "forks_count": 3235,
+      "open_issues_count": 58,
       "language": "Python",
       "gem_score": 3.47,
       "momentum_trend": 0,
@@ -519,7 +480,7 @@
       "maintenance_score": 51,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T04:42:40.840Z"
+      "first_seen": "2026-12-23T18:37:41.423Z"
     }
   ]
 }
