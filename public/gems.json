@@ -1,116 +1,84 @@
 {
-  "last_mined": "2026-12-23T18:42:54.602Z",
-  "count": 13,
+  "last_mined": "2026-12-24T04:52:54.892Z",
+  "count": 16,
   "gems": [
     {
-      "name": "NOCA",
-      "full_name": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "stars": 10788,
-      "forks_count": 893,
-      "open_issues_count": 83,
-      "language": "Python",
-      "gem_score": 37.39,
-      "momentum_trend": 9.12,
-      "recent_commits": 79,
-      "merged_prs_count": 32,
-      "topics": [],
-      "activity": [
-        0,
-        3,
-        23,
-        79
-      ],
-      "good_first_issues_url": "https://github.com/NVIDIA/NOCA/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T04:48:08Z",
-      "is_hype": true,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v0.0.2",
-        "published_at": "2026-12-23T04:48:08Z"
-      },
-      "featured": true,
-      "maintenance_score": 6,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
-    },
-    {
-      "name": "GNM",
-      "full_name": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "url": "https://github.com/google/GNM",
-      "stars": 8867,
-      "forks_count": 793,
-      "open_issues_count": 17,
-      "language": "Python",
-      "gem_score": 32.79,
-      "momentum_trend": 9.52,
-      "recent_commits": 73,
-      "merged_prs_count": 50,
+      "name": "electron",
+      "full_name": "electron/electron",
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "url": "https://github.com/electron/electron",
+      "stars": 124553,
+      "forks_count": 18021,
+      "open_issues_count": 635,
+      "language": "C++",
+      "gem_score": 27.59,
+      "momentum_trend": 0.64,
+      "recent_commits": 14,
+      "merged_prs_count": 49,
       "topics": [
-        "3dmm",
-        "gnm",
-        "parametric-model"
+        "electron",
+        "javascript",
+        "c-plus-plus"
       ],
       "activity": [
-        6,
-        11,
-        6,
-        73
+        15,
+        31,
+        20,
+        14
       ],
-      "good_first_issues_url": "https://github.com/google/GNM/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/electron/electron/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-21T22:18:10Z",
+      "pushed_at": "2026-12-23T13:51:11Z",
       "is_hype": false,
-      "license": "Apache-2.0",
-      "latest_release": null,
-      "featured": true,
-      "maintenance_score": 1,
-      "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-23T18:37:41.423Z"
-    },
-    {
-      "name": "Vibe-Trading",
-      "full_name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 43036,
-      "forks_count": 6788,
-      "open_issues_count": 42,
-      "language": "Python",
-      "gem_score": 29.94,
-      "momentum_trend": 0.56,
-      "recent_commits": 104,
-      "merged_prs_count": 45,
-      "topics": [
-        "backtesting",
-        "multi-agent",
-        "quantitative-finance"
-      ],
-      "activity": [
-        213,
-        91,
-        249,
-        104
-      ],
-      "good_first_issues_url": "https://github.com/HKUDS/Vibe-Trading/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T16:32:58Z",
-      "is_hype": true,
       "license": "MIT",
       "latest_release": {
-        "tag": "v0.1.21",
-        "published_at": "2026-12-18T19:47:58Z"
+        "tag": "v45.8.2",
+        "published_at": "2026-12-18T04:10:59Z"
       },
       "featured": true,
-      "maintenance_score": 4,
+      "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "mlflow",
+      "full_name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 29651,
+      "forks_count": 6809,
+      "open_issues_count": 1016,
+      "language": "Python",
+      "gem_score": 26.31,
+      "momentum_trend": 2.03,
+      "recent_commits": 306,
+      "merged_prs_count": 50,
+      "topics": [
+        "machine-learning",
+        "ai",
+        "mlflow"
+      ],
+      "activity": [
+        115,
+        124,
+        213,
+        306
+      ],
+      "good_first_issues_url": "https://github.com/mlflow/mlflow/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-24T04:36:54Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v3.19.0",
+        "published_at": "2026-12-21T05:24:01Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
       "name": "Skald",
@@ -121,9 +89,9 @@
       "forks_count": 19,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 24.19,
-      "momentum_trend": 2.25,
-      "recent_commits": 6,
+      "gem_score": 23.37,
+      "momentum_trend": 1.67,
+      "recent_commits": 5,
       "merged_prs_count": 2,
       "topics": [
         "cross-platform",
@@ -133,8 +101,8 @@
       "activity": [
         1,
         6,
-        1,
-        6
+        2,
+        5
       ],
       "good_first_issues_url": "https://github.com/BuLEEto/Skald/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -146,82 +114,85 @@
       "maintenance_score": 16,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
-      "name": "OpenHack",
-      "full_name": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "url": "https://github.com/openhackai/OpenHack",
-      "stars": 5636,
-      "forks_count": 842,
-      "open_issues_count": 29,
-      "language": "TypeScript",
-      "gem_score": 22.55,
-      "momentum_trend": 5.25,
-      "recent_commits": 7,
-      "merged_prs_count": 8,
-      "topics": [
-        "agents",
-        "llm",
-        "ai"
-      ],
-      "activity": [
-        0,
-        2,
-        2,
-        7
-      ],
-      "good_first_issues_url": "https://github.com/openhackai/OpenHack/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T11:02:43Z",
-      "is_hype": false,
-      "license": "AGPL-3.0",
-      "latest_release": {
-        "tag": "v2.1.1",
-        "published_at": "2026-12-18T23:43:48Z"
-      },
-      "featured": true,
-      "maintenance_score": 2,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
-    },
-    {
-      "name": "skills",
-      "full_name": "google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "url": "https://github.com/google/skills",
-      "stars": 27085,
-      "forks_count": 2256,
-      "open_issues_count": 55,
+      "name": "vllm",
+      "full_name": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 99459,
+      "forks_count": 26731,
+      "open_issues_count": 3729,
       "language": "Python",
-      "gem_score": 18.08,
-      "momentum_trend": 0.79,
-      "recent_commits": 33,
-      "merged_prs_count": 3,
+      "gem_score": 20.02,
+      "momentum_trend": 1.06,
+      "recent_commits": 548,
+      "merged_prs_count": 50,
       "topics": [
-        "google",
-        "googlecloud",
-        "skills"
+        "gpt",
+        "llm",
+        "pytorch"
       ],
       "activity": [
-        25,
-        47,
-        54,
-        33
+        414,
+        600,
+        536,
+        548
       ],
-      "good_first_issues_url": "https://github.com/google/skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T16:03:45Z",
+      "good_first_issues_url": "https://github.com/vllm-project/vllm/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-24T04:46:52Z",
       "is_hype": true,
       "license": "Apache-2.0",
-      "latest_release": null,
+      "latest_release": {
+        "tag": "v0.35.0",
+        "published_at": "2026-12-08T11:07:57Z"
+      },
       "featured": true,
-      "maintenance_score": 5,
+      "maintenance_score": 0,
       "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "n8n",
+      "full_name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 215213,
+      "forks_count": 61971,
+      "open_issues_count": 337,
+      "language": "TypeScript",
+      "gem_score": 18.58,
+      "momentum_trend": 0.79,
+      "recent_commits": 468,
+      "merged_prs_count": 50,
+      "topics": [
+        "automation",
+        "ipaas",
+        "n8n"
+      ],
+      "activity": [
+        703,
+        506,
+        559,
+        468
+      ],
+      "good_first_issues_url": "https://github.com/n8n-io/n8n/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-24T02:50:49Z",
+      "is_hype": true,
+      "license": "NOASSERTION",
+      "latest_release": {
+        "tag": "n8n@3.7.5",
+        "published_at": "2026-12-23T09:36:22Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
       "name": "NuMojo",
@@ -232,7 +203,7 @@
       "forks_count": 30,
       "open_issues_count": 17,
       "language": "Mojo",
-      "gem_score": 17.79,
+      "gem_score": 17.78,
       "momentum_trend": 4,
       "recent_commits": 4,
       "merged_prs_count": 9,
@@ -259,46 +230,7 @@
       "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
-    },
-    {
-      "name": "garak",
-      "full_name": "NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "url": "https://github.com/NVIDIA/garak",
-      "stars": 12850,
-      "forks_count": 1896,
-      "open_issues_count": 373,
-      "language": "Python",
-      "gem_score": 17.68,
-      "momentum_trend": 0.65,
-      "recent_commits": 23,
-      "merged_prs_count": 49,
-      "topics": [
-        "ai",
-        "llm-evaluation",
-        "llm-security"
-      ],
-      "activity": [
-        44,
-        45,
-        17,
-        23
-      ],
-      "good_first_issues_url": "https://github.com/NVIDIA/garak/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": true,
-      "pushed_at": "2026-12-22T20:49:28Z",
-      "is_hype": true,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v0.18.0",
-        "published_at": "2026-12-04T03:02:04Z"
-      },
-      "featured": true,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
       "name": "karl2d",
@@ -319,8 +251,8 @@
         "odin-lang"
       ],
       "activity": [
-        12,
-        9,
+        14,
+        7,
         0,
         1
       ],
@@ -334,46 +266,270 @@
         "published_at": "2026-12-01T21:03:27Z"
       },
       "featured": false,
-      "maintenance_score": 17,
+      "maintenance_score": 18,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
-      "name": "3FS",
-      "full_name": "deepseek-ai/3FS",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": 12478,
-      "forks_count": 1311,
-      "open_issues_count": 141,
-      "language": "C++",
-      "gem_score": 12.44,
-      "momentum_trend": 1,
-      "recent_commits": 6,
-      "merged_prs_count": 13,
-      "topics": [
-        "distributed-file-system",
-        "kvcache",
-        "rdma"
-      ],
+      "name": "no_gfx_api",
+      "full_name": "leotmp/no_gfx_api",
+      "description": null,
+      "url": "https://github.com/leotmp/no_gfx_api",
+      "stars": 332,
+      "forks_count": 24,
+      "open_issues_count": 6,
+      "language": "Odin",
+      "gem_score": 14.22,
+      "momentum_trend": 3,
+      "recent_commits": 4,
+      "merged_prs_count": 1,
+      "topics": [],
       "activity": [
         0,
         0,
-        0,
-        6
+        4,
+        4
       ],
-      "good_first_issues_url": "https://github.com/deepseek-ai/3FS/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/leotmp/no_gfx_api/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-23T07:09:17Z",
-      "is_hype": true,
+      "pushed_at": "2026-12-23T23:18:22Z",
+      "is_hype": false,
       "license": "MIT",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "xgboost",
+      "full_name": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "url": "https://github.com/dmlc/xgboost",
+      "stars": 29197,
+      "forks_count": 9049,
+      "open_issues_count": 391,
+      "language": "C++",
+      "gem_score": 13.22,
+      "momentum_trend": 0.63,
+      "recent_commits": 11,
+      "merged_prs_count": 49,
+      "topics": [
+        "gbdt",
+        "gbrt",
+        "gbm"
+      ],
+      "activity": [
+        17,
+        18,
+        17,
+        11
+      ],
+      "good_first_issues_url": "https://github.com/dmlc/xgboost/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-23T13:27:44Z",
+      "is_hype": false,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v3.5.0",
+        "published_at": "2026-12-21T11:31:25Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "pydantic",
+      "full_name": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "url": "https://github.com/pydantic/pydantic",
+      "stars": 30246,
+      "forks_count": 3410,
+      "open_issues_count": 573,
+      "language": "Python",
+      "gem_score": 13.18,
+      "momentum_trend": 1.18,
+      "recent_commits": 15,
+      "merged_prs_count": 49,
+      "topics": [
+        "validation",
+        "parsing",
+        "json-schema"
+      ],
+      "activity": [
+        14,
+        13,
+        11,
+        15
+      ],
+      "good_first_issues_url": "https://github.com/pydantic/pydantic/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-22T17:16:43Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v2.14.4",
+        "published_at": "2026-11-19T13:50:36Z"
+      },
+      "featured": true,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "svelte",
+      "full_name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "url": "https://github.com/sveltejs/svelte",
+      "stars": 90266,
+      "forks_count": 5456,
+      "open_issues_count": 690,
+      "language": "JavaScript",
+      "gem_score": 12.21,
+      "momentum_trend": 1.62,
+      "recent_commits": 91,
+      "merged_prs_count": 50,
+      "topics": [
+        "template",
+        "ui",
+        "compiler"
+      ],
+      "activity": [
+        56,
+        46,
+        67,
+        91
+      ],
+      "good_first_issues_url": "https://github.com/sveltejs/svelte/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-23T23:49:07Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "svelte@5.63.0",
+        "published_at": "2026-12-20T17:08:28Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "go",
+      "full_name": "golang/go",
+      "description": "The Go programming language",
+      "url": "https://github.com/golang/go",
+      "stars": 138435,
+      "forks_count": 19607,
+      "open_issues_count": 9360,
+      "language": "Go",
+      "gem_score": 12.15,
+      "momentum_trend": 0.24,
+      "recent_commits": 30,
+      "merged_prs_count": 0,
+      "topics": [
+        "programming-language",
+        "language",
+        "go"
+      ],
+      "activity": [
+        85,
+        200,
+        97,
+        30
+      ],
+      "good_first_issues_url": "https://github.com/golang/go/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-23T21:30:53Z",
+      "is_hype": false,
+      "license": "BSD-3-Clause",
+      "latest_release": null,
+      "featured": true,
+      "maintenance_score": 1582,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "solid",
+      "full_name": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "url": "https://github.com/solidjs/solid",
+      "stars": 37223,
+      "forks_count": 1264,
+      "open_issues_count": 42,
+      "language": "TypeScript",
+      "gem_score": 11.85,
+      "momentum_trend": 2.62,
+      "recent_commits": 82,
+      "merged_prs_count": 50,
+      "topics": [
+        "javascript",
+        "performance",
+        "solid"
+      ],
+      "activity": [
+        28,
+        34,
+        32,
+        82
+      ],
+      "good_first_issues_url": "https://github.com/solidjs/solid/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-23T22:36:42Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "@solidjs/web@2.0.6",
+        "published_at": "2026-12-20T10:18:27Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-24T04:48:34.922Z"
+    },
+    {
+      "name": "kafka",
+      "full_name": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "url": "https://github.com/apache/kafka",
+      "stars": 34482,
+      "forks_count": 15793,
+      "open_issues_count": 0,
+      "language": "Java",
+      "gem_score": 10.99,
+      "momentum_trend": 1.29,
+      "recent_commits": 81,
+      "merged_prs_count": 35,
+      "topics": [
+        "scala",
+        "kafka",
+        "java"
+      ],
+      "activity": [
+        68,
+        54,
+        67,
+        81
+      ],
+      "good_first_issues_url": "https://github.com/apache/kafka/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-24T03:32:15Z",
+      "is_hype": false,
+      "license": "Apache-2.0",
       "latest_release": null,
       "featured": true,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
       "name": "ols",
@@ -395,8 +551,8 @@
       ],
       "activity": [
         3,
-        9,
-        24,
+        10,
+        23,
         7
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
@@ -409,10 +565,10 @@
         "published_at": "2026-12-07T23:42:30Z"
       },
       "featured": false,
-      "maintenance_score": 4,
+      "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -420,12 +576,12 @@
       "description": "Learn GPU Programming in Mojo🔥 by Solving Puzzles",
       "url": "https://github.com/modular/mojo-gpu-puzzles",
       "stars": 455,
-      "forks_count": 397,
+      "forks_count": 398,
       "open_issues_count": 0,
       "language": "Mojo",
-      "gem_score": 9.54,
-      "momentum_trend": 0.91,
-      "recent_commits": 7,
+      "gem_score": 10.19,
+      "momentum_trend": 1.17,
+      "recent_commits": 9,
       "merged_prs_count": 0,
       "topics": [
         "mojo",
@@ -436,51 +592,19 @@
         9,
         6,
         8,
-        7
+        9
       ],
       "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-22T07:17:53Z",
+      "pushed_at": "2026-12-23T23:47:35Z",
       "is_hype": false,
       "license": "NOASSERTION",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 155,
+      "maintenance_score": 156,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-23T18:37:41.423Z"
-    },
-    {
-      "name": "harness2",
-      "full_name": "google-research/harness2",
-      "description": "No description available.",
-      "url": "https://github.com/google-research/harness2",
-      "stars": 32963,
-      "forks_count": 3235,
-      "open_issues_count": 58,
-      "language": "Python",
-      "gem_score": 3.47,
-      "momentum_trend": 0,
-      "recent_commits": 0,
-      "merged_prs_count": 0,
-      "topics": [],
-      "activity": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "good_first_issues_url": "https://github.com/google-research/harness2/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-11-02T02:17:27Z",
-      "is_hype": false,
-      "license": "Apache-2.0",
-      "latest_release": null,
-      "featured": true,
-      "maintenance_score": 51,
-      "bundle_size": null,
-      "is_verified": false,
-      "first_seen": "2026-12-23T18:37:41.423Z"
+      "first_seen": "2026-12-24T04:48:34.922Z"
     }
   ]
 }
