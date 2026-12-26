@@ -1,17 +1,17 @@
 {
-  "last_mined": "2026-12-25T18:22:00.977Z",
-  "count": 12,
+  "last_mined": "2026-12-26T04:35:18.976Z",
+  "count": 14,
   "gems": [
     {
       "name": "dsh-TUI",
       "full_name": "ccch1mneyyy/dsh-TUI",
       "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "stars": 9601,
-      "forks_count": 465,
+      "stars": 9716,
+      "forks_count": 472,
       "open_issues_count": 87,
       "language": "TypeScript",
-      "gem_score": 34.24,
+      "gem_score": 34.19,
       "momentum_trend": 0.04,
       "recent_commits": 6,
       "merged_prs_count": 50,
@@ -21,14 +21,14 @@
         "deepseek"
       ],
       "activity": [
-        72,
-        7,
+        74,
+        5,
         368,
         6
       ],
       "good_first_issues_url": "https://github.com/ccch1mneyyy/dsh-TUI/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-25T18:16:38Z",
+      "pushed_at": "2026-12-26T04:28:32Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": {
@@ -39,18 +39,18 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "reverse-api-engineer",
       "full_name": "kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 11203,
-      "forks_count": 1044,
-      "open_issues_count": 4,
+      "stars": 11750,
+      "forks_count": 1085,
+      "open_issues_count": 6,
       "language": "Python",
-      "gem_score": 29.16,
+      "gem_score": 29,
       "momentum_trend": 20.86,
       "recent_commits": 146,
       "merged_prs_count": 43,
@@ -63,7 +63,7 @@
       ],
       "good_first_issues_url": "https://github.com/kalil0321/reverse-api-engineer/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-25T15:16:36Z",
+      "pushed_at": "2026-12-25T23:09:28Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
@@ -74,20 +74,59 @@
       "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
+    },
+    {
+      "name": "Horizon",
+      "full_name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 18352,
+      "forks_count": 2589,
+      "open_issues_count": 3,
+      "language": "Python",
+      "gem_score": 27.84,
+      "momentum_trend": 4.65,
+      "recent_commits": 62,
+      "merged_prs_count": 47,
+      "topics": [
+        "aggregator",
+        "news",
+        "llm"
+      ],
+      "activity": [
+        11,
+        8,
+        21,
+        62
+      ],
+      "good_first_issues_url": "https://github.com/Thysrael/Horizon/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-26T03:43:53Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v2.0.0",
+        "published_at": "2026-12-24T07:45:41Z"
+      },
+      "featured": true,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "mlflow",
       "full_name": "mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "url": "https://github.com/mlflow/mlflow",
-      "stars": 30234,
-      "forks_count": 6841,
-      "open_issues_count": 1017,
+      "stars": 30369,
+      "forks_count": 6850,
+      "open_issues_count": 1018,
       "language": "Python",
-      "gem_score": 26.16,
-      "momentum_trend": 1.7,
-      "recent_commits": 278,
+      "gem_score": 26.17,
+      "momentum_trend": 1.71,
+      "recent_commits": 283,
       "merged_prs_count": 50,
       "topics": [
         "machine-learning",
@@ -95,14 +134,14 @@
         "mlflow"
       ],
       "activity": [
-        130,
-        126,
-        236,
-        278
+        133,
+        128,
+        235,
+        283
       ],
       "good_first_issues_url": "https://github.com/mlflow/mlflow/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-25T18:07:55Z",
+      "pushed_at": "2026-12-26T02:26:07Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": {
@@ -113,20 +152,20 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "dsh-Go",
       "full_name": "ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": 77322,
-      "forks_count": 3210,
-      "open_issues_count": 2103,
+      "stars": 78068,
+      "forks_count": 3250,
+      "open_issues_count": 2122,
       "language": "Dart",
-      "gem_score": 25.55,
-      "momentum_trend": 0.14,
-      "recent_commits": 38,
+      "gem_score": 25.05,
+      "momentum_trend": 0.11,
+      "recent_commits": 31,
       "merged_prs_count": 50,
       "topics": [
         "ai-agent",
@@ -134,10 +173,10 @@
         "android-app"
       ],
       "activity": [
-        451,
-        293,
-        70,
-        38
+        462,
+        282,
+        77,
+        31
       ],
       "good_first_issues_url": "https://github.com/ccch1mneyyy/dsh-Go/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -149,21 +188,60 @@
         "published_at": "2026-12-23T10:23:40Z"
       },
       "featured": false,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-26T04:30:21.463Z"
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 171951,
+      "forks_count": 17880,
+      "open_issues_count": 55,
+      "language": "Python",
+      "gem_score": 22.49,
+      "momentum_trend": 2.12,
+      "recent_commits": 36,
+      "merged_prs_count": 49,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude"
+      ],
+      "activity": [
+        18,
+        15,
+        18,
+        36
+      ],
+      "good_first_issues_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-26T04:06:39Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v2.15.0",
+        "published_at": "2026-08-13T17:10:40Z"
+      },
+      "featured": false,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "Skald",
       "full_name": "BuLEEto/Skald",
       "description": "A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode.",
       "url": "https://github.com/BuLEEto/Skald",
-      "stars": 219,
+      "stars": 220,
       "forks_count": 19,
       "open_issues_count": 0,
       "language": "Odin",
-      "gem_score": 22.34,
+      "gem_score": 22.31,
       "momentum_trend": 1.2,
       "recent_commits": 4,
       "merged_prs_count": 2,
@@ -188,46 +266,45 @@
       "maintenance_score": 18,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
-      "name": "ui-ux-pro-max-skill",
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 171456,
-      "forks_count": 17843,
-      "open_issues_count": 56,
-      "language": "Python",
-      "gem_score": 22.29,
-      "momentum_trend": 1.88,
-      "recent_commits": 32,
-      "merged_prs_count": 49,
+      "name": "NuMojo",
+      "full_name": "Mojo-Numerics-and-Algorithms-group/NuMojo",
+      "description": "NuMojo is a library for numerical computing in Mojo 🔥 similar to numpy in Python.",
+      "url": "https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo",
+      "stars": 251,
+      "forks_count": 30,
+      "open_issues_count": 17,
+      "language": "Mojo",
+      "gem_score": 16.62,
+      "momentum_trend": 0.86,
+      "recent_commits": 2,
+      "merged_prs_count": 9,
       "topics": [
-        "ai-skills",
-        "antigravity",
-        "claude"
+        "mathematics",
+        "numerical-analysis"
       ],
       "activity": [
-        17,
-        15,
-        19,
-        32
+        0,
+        2,
+        5,
+        2
       ],
-      "good_first_issues_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-25T16:09:01Z",
-      "is_hype": true,
-      "license": "MIT",
+      "good_first_issues_url": "https://github.com/Mojo-Numerics-and-Algorithms-group/NuMojo/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": true,
+      "pushed_at": "2026-12-26T02:41:28Z",
+      "is_hype": false,
+      "license": "Apache-2.0",
       "latest_release": {
-        "tag": "v2.15.0",
-        "published_at": "2026-08-13T17:10:40Z"
+        "tag": "v0.12.0",
+        "published_at": "2026-10-25T14:25:22Z"
       },
       "featured": false,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "karl2d",
@@ -238,7 +315,7 @@
       "forks_count": 67,
       "open_issues_count": 28,
       "language": "Odin",
-      "gem_score": 16.05,
+      "gem_score": 16.04,
       "momentum_trend": 0.15,
       "recent_commits": 1,
       "merged_prs_count": 11,
@@ -263,23 +340,23 @@
         "published_at": "2026-12-01T21:03:27Z"
       },
       "featured": false,
-      "maintenance_score": 19,
+      "maintenance_score": 20,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "monty",
       "full_name": "pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "url": "https://github.com/pydantic/monty",
-      "stars": 10130,
-      "forks_count": 600,
+      "stars": 10280,
+      "forks_count": 608,
       "open_issues_count": 118,
       "language": "Rust",
-      "gem_score": 14.36,
-      "momentum_trend": 0.52,
-      "recent_commits": 25,
+      "gem_score": 14.23,
+      "momentum_trend": 0.48,
+      "recent_commits": 23,
       "merged_prs_count": 50,
       "topics": [
         "python",
@@ -289,8 +366,8 @@
       "activity": [
         46,
         64,
-        33,
-        25
+        35,
+        23
       ],
       "good_first_issues_url": "https://github.com/pydantic/monty/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -305,7 +382,7 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "no_gfx_api",
@@ -316,7 +393,7 @@
       "forks_count": 24,
       "open_issues_count": 6,
       "language": "Odin",
-      "gem_score": 14.19,
+      "gem_score": 14.18,
       "momentum_trend": 3,
       "recent_commits": 4,
       "merged_prs_count": 1,
@@ -334,24 +411,24 @@
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 1,
+      "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "ols",
       "full_name": "DanielGavin/ols",
       "description": "Language server for Odin",
       "url": "https://github.com/DanielGavin/ols",
-      "stars": 1269,
+      "stars": 1270,
       "forks_count": 216,
-      "open_issues_count": 117,
+      "open_issues_count": 118,
       "language": "Odin",
-      "gem_score": 11.27,
-      "momentum_trend": 0.79,
+      "gem_score": 11.39,
+      "momentum_trend": 0.75,
       "recent_commits": 10,
-      "merged_prs_count": 16,
+      "merged_prs_count": 17,
       "topics": [
         "language-server",
         "odin",
@@ -359,13 +436,13 @@
       ],
       "activity": [
         3,
-        13,
-        22,
+        14,
+        23,
         10
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-25T02:24:59Z",
+      "pushed_at": "2026-12-25T20:00:37Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": {
@@ -376,7 +453,7 @@
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -387,7 +464,7 @@
       "forks_count": 398,
       "open_issues_count": 0,
       "language": "Mojo",
-      "gem_score": 9.87,
+      "gem_score": 9.86,
       "momentum_trend": 1,
       "recent_commits": 8,
       "merged_prs_count": 0,
@@ -398,8 +475,8 @@
       ],
       "activity": [
         10,
-        4,
-        10,
+        5,
+        9,
         8
       ],
       "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
@@ -409,10 +486,10 @@
       "license": "NOASSERTION",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 157,
+      "maintenance_score": 158,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     },
     {
       "name": "odin-http",
@@ -440,7 +517,7 @@
       ],
       "good_first_issues_url": "https://github.com/laytan/odin-http/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-25T00:21:43Z",
+      "pushed_at": "2026-12-26T00:09:14Z",
       "is_hype": false,
       "license": "MIT",
       "latest_release": null,
@@ -448,7 +525,7 @@
       "maintenance_score": 34,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-25T18:17:05.835Z"
+      "first_seen": "2026-12-26T04:30:21.463Z"
     }
   ]
 }
