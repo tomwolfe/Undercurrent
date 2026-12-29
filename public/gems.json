@@ -1,65 +1,26 @@
 {
-  "last_mined": "2026-12-29T05:56:09.563Z",
-  "count": 16,
+  "last_mined": "2026-12-29T19:40:55.909Z",
+  "count": 17,
   "gems": [
-    {
-      "name": "lusor",
-      "full_name": "lusor-ai/lusor",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "url": "https://github.com/lusor-ai/lusor",
-      "stars": 2788,
-      "forks_count": 410,
-      "open_issues_count": 7,
-      "language": "TypeScript",
-      "gem_score": 57.37,
-      "momentum_trend": 3.28,
-      "recent_commits": 153,
-      "merged_prs_count": 50,
-      "topics": [
-        "android",
-        "android-automation",
-        "ios-automation"
-      ],
-      "activity": [
-        15,
-        2,
-        123,
-        153
-      ],
-      "good_first_issues_url": "https://github.com/lusor-ai/lusor/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": true,
-      "pushed_at": "2026-12-29T04:43:36Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v0.7.18",
-        "published_at": "2026-12-29T04:43:36Z"
-      },
-      "featured": true,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
-    },
     {
       "name": "agent-wechat",
       "full_name": "thisnick/agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "url": "https://github.com/thisnick/agent-wechat",
-      "stars": 4150,
-      "forks_count": 1792,
-      "open_issues_count": 52,
+      "stars": 5045,
+      "forks_count": 2100,
+      "open_issues_count": 55,
       "language": "Rust",
-      "gem_score": 48.6,
-      "momentum_trend": 2.19,
-      "recent_commits": 856,
+      "gem_score": 47.37,
+      "momentum_trend": 2.13,
+      "recent_commits": 834,
       "merged_prs_count": 50,
       "topics": [],
       "activity": [
-        374,
-        574,
-        224,
-        856
+        378,
+        582,
+        214,
+        834
       ],
       "good_first_issues_url": "https://github.com/thisnick/agent-wechat/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -71,21 +32,99 @@
         "published_at": "2026-12-26T23:40:51Z"
       },
       "featured": false,
-      "maintenance_score": 2,
+      "maintenance_score": 24,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
+    },
+    {
+      "name": "raea",
+      "full_name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "stars": 7524,
+      "forks_count": 584,
+      "open_issues_count": 11,
+      "language": "TypeScript",
+      "gem_score": 41.85,
+      "momentum_trend": 0.37,
+      "recent_commits": 75,
+      "merged_prs_count": 50,
+      "topics": [
+        "agent-skills",
+        "bevy",
+        "claude-code"
+      ],
+      "activity": [
+        174,
+        398,
+        34,
+        75
+      ],
+      "good_first_issues_url": "https://github.com/shinyobjectz/raea/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-29T18:02:22Z",
+      "is_hype": true,
+      "license": "NOASSERTION",
+      "latest_release": {
+        "tag": "v0.2.0",
+        "published_at": "2026-12-13T15:45:32Z"
+      },
+      "featured": true,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-29T19:35:30.944Z"
+    },
+    {
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 30006,
+      "forks_count": 5287,
+      "open_issues_count": 54,
+      "language": "Python",
+      "gem_score": 30.01,
+      "momentum_trend": 6.55,
+      "recent_commits": 696,
+      "merged_prs_count": 50,
+      "topics": [
+        "agent",
+        "ai",
+        "cybersecurity"
+      ],
+      "activity": [
+        59,
+        39,
+        221,
+        696
+      ],
+      "good_first_issues_url": "https://github.com/BitterSecurity/Decepticon/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-29T19:34:00Z",
+      "is_hype": true,
+      "license": "Apache-2.0",
+      "latest_release": {
+        "tag": "v2.2.2",
+        "published_at": "2026-10-28T05:56:43Z"
+      },
+      "featured": false,
+      "maintenance_score": 0,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "Horizon",
       "full_name": "Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 22940,
-      "forks_count": 2989,
-      "open_issues_count": 9,
+      "stars": 23616,
+      "forks_count": 3057,
+      "open_issues_count": 10,
       "language": "Python",
-      "gem_score": 29.97,
+      "gem_score": 29.86,
       "momentum_trend": 13.07,
       "recent_commits": 183,
       "merged_prs_count": 50,
@@ -95,9 +134,9 @@
         "llm"
       ],
       "activity": [
-        17,
-        1,
-        24,
+        18,
+        9,
+        15,
         183
       ],
       "good_first_issues_url": "https://github.com/Thysrael/Horizon/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
@@ -110,62 +149,98 @@
         "published_at": "2026-12-28T03:11:24Z"
       },
       "featured": true,
-      "maintenance_score": 0,
+      "maintenance_score": 14,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
-      "name": "Decepticon",
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 28697,
-      "forks_count": 5040,
-      "open_issues_count": 56,
-      "language": "Python",
-      "gem_score": 29.75,
-      "momentum_trend": 5.36,
-      "recent_commits": 554,
-      "merged_prs_count": 50,
+      "name": "Skald",
+      "full_name": "BuLEEto/Skald",
+      "description": "A declarative GUI framework for Odin. The predictability of Elm with the performance of immediate mode.",
+      "url": "https://github.com/BuLEEto/Skald",
+      "stars": 223,
+      "forks_count": 19,
+      "open_issues_count": 0,
+      "language": "Odin",
+      "gem_score": 25.11,
+      "momentum_trend": 1.85,
+      "recent_commits": 8,
+      "merged_prs_count": 2,
       "topics": [
-        "agent",
-        "ai",
-        "cybersecurity"
+        "cross-platform",
+        "elm-architecture",
+        "gui"
       ],
       "activity": [
-        57,
-        31,
-        222,
-        554
+        5,
+        1,
+        7,
+        8
       ],
-      "good_first_issues_url": "https://github.com/BitterSecurity/Decepticon/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/BuLEEto/Skald/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-29T05:47:30Z",
+      "pushed_at": "2026-12-29T14:11:38Z",
+      "is_hype": false,
+      "license": "Zlib",
+      "latest_release": null,
+      "featured": false,
+      "maintenance_score": 22,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-29T19:35:30.944Z"
+    },
+    {
+      "name": "impeccable",
+      "full_name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "url": "https://github.com/pbakaus/impeccable",
+      "stars": 132830,
+      "forks_count": 8144,
+      "open_issues_count": 43,
+      "language": "Rust",
+      "gem_score": 24.73,
+      "momentum_trend": 0.2,
+      "recent_commits": 133,
+      "merged_prs_count": 47,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop"
+      ],
+      "activity": [
+        784,
+        771,
+        413,
+        133
+      ],
+      "good_first_issues_url": "https://github.com/pbakaus/impeccable/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-29T15:40:39Z",
       "is_hype": true,
       "license": "Apache-2.0",
       "latest_release": {
-        "tag": "v2.2.2",
-        "published_at": "2026-10-28T05:56:43Z"
+        "tag": "engine-v0.1.58",
+        "published_at": "2026-12-29T14:05:36Z"
       },
       "featured": false,
       "maintenance_score": 0,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "agent-sprite-forge",
       "full_name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 11345,
-      "forks_count": 951,
-      "open_issues_count": 4,
+      "stars": 12753,
+      "forks_count": 1058,
+      "open_issues_count": 7,
       "language": "Python",
-      "gem_score": 21.8,
-      "momentum_trend": 2.57,
-      "recent_commits": 24,
+      "gem_score": 21.74,
+      "momentum_trend": 2.79,
+      "recent_commits": 26,
       "merged_prs_count": 7,
       "topics": [
         "agent-skills",
@@ -173,64 +248,25 @@
         "pixel-art"
       ],
       "activity": [
-        21,
-        7,
+        27,
+        1,
         0,
-        24
+        26
       ],
       "good_first_issues_url": "https://github.com/0x0funky/agent-sprite-forge/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-28T13:38:02Z",
+      "pushed_at": "2026-12-29T19:32:58Z",
       "is_hype": true,
       "license": "MIT",
       "latest_release": {
-        "tag": "v1.1.3",
-        "published_at": "2026-12-28T13:38:08Z"
+        "tag": "v1.2.0",
+        "published_at": "2026-12-29T18:39:09Z"
       },
       "featured": true,
-      "maintenance_score": 0,
+      "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
-    },
-    {
-      "name": "Agent-Reach",
-      "full_name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 129036,
-      "forks_count": 11621,
-      "open_issues_count": 117,
-      "language": "Python",
-      "gem_score": 20.31,
-      "momentum_trend": 8.5,
-      "recent_commits": 34,
-      "merged_prs_count": 26,
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search"
-      ],
-      "activity": [
-        2,
-        3,
-        7,
-        34
-      ],
-      "good_first_issues_url": "https://github.com/Panniantong/Agent-Reach/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-28T09:25:09Z",
-      "is_hype": true,
-      "license": "MIT",
-      "latest_release": {
-        "tag": "v1.6.3",
-        "published_at": "2026-12-22T08:48:39Z"
-      },
-      "featured": true,
-      "maintenance_score": 0,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "NuMojo",
@@ -268,7 +304,46 @@
       "maintenance_score": 3,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
+    },
+    {
+      "name": "Agent-Reach",
+      "full_name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 130045,
+      "forks_count": 11679,
+      "open_issues_count": 119,
+      "language": "Python",
+      "gem_score": 16.14,
+      "momentum_trend": 0.29,
+      "recent_commits": 4,
+      "merged_prs_count": 26,
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search"
+      ],
+      "activity": [
+        2,
+        3,
+        37,
+        4
+      ],
+      "good_first_issues_url": "https://github.com/Panniantong/Agent-Reach/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-28T09:25:09Z",
+      "is_hype": true,
+      "license": "MIT",
+      "latest_release": {
+        "tag": "v1.6.3",
+        "published_at": "2026-12-22T08:48:39Z"
+      },
+      "featured": true,
+      "maintenance_score": 1,
+      "bundle_size": null,
+      "is_verified": true,
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "karl2d",
@@ -279,7 +354,7 @@
       "forks_count": 82,
       "open_issues_count": 28,
       "language": "Odin",
-      "gem_score": 15.61,
+      "gem_score": 15.6,
       "momentum_trend": 0.56,
       "recent_commits": 3,
       "merged_prs_count": 6,
@@ -307,46 +382,42 @@
       "maintenance_score": 23,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
-      "name": "MinerU",
-      "full_name": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
-      "stars": 88579,
-      "forks_count": 7173,
-      "open_issues_count": 26,
-      "language": "Python",
-      "gem_score": 15.34,
-      "momentum_trend": 2.34,
-      "recent_commits": 120,
-      "merged_prs_count": 50,
-      "topics": [
-        "extract-data",
-        "layout-analysis",
-        "ocr"
-      ],
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 360559,
+      "forks_count": 30516,
+      "open_issues_count": 188,
+      "language": "Shell",
+      "gem_score": 14.92,
+      "momentum_trend": 0.53,
+      "recent_commits": 8,
+      "merged_prs_count": 49,
+      "topics": [],
       "activity": [
-        49,
-        58,
-        47,
-        120
+        23,
+        17,
+        5,
+        8
       ],
-      "good_first_issues_url": "https://github.com/opendatalab/MinerU/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "good_first_issues_url": "https://github.com/mattpocock/skills/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-29T03:28:04Z",
+      "pushed_at": "2026-12-28T16:13:44Z",
       "is_hype": true,
-      "license": "NOASSERTION",
+      "license": "MIT",
       "latest_release": {
-        "tag": "mineru-4.5.6-released",
-        "published_at": "2026-12-26T20:15:16Z"
+        "tag": "v1.3.2",
+        "published_at": "2026-10-29T10:27:41Z"
       },
       "featured": true,
-      "maintenance_score": 2,
+      "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "no_gfx_api",
@@ -357,7 +428,7 @@
       "forks_count": 24,
       "open_issues_count": 6,
       "language": "Odin",
-      "gem_score": 13.24,
+      "gem_score": 13.23,
       "momentum_trend": 1.8,
       "recent_commits": 3,
       "merged_prs_count": 1,
@@ -378,46 +449,7 @@
       "maintenance_score": 5,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-29T05:51:20.026Z"
-    },
-    {
-      "name": "or-tools",
-      "full_name": "google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "url": "https://github.com/google/or-tools",
-      "stars": 16676,
-      "forks_count": 2800,
-      "open_issues_count": 107,
-      "language": "C++",
-      "gem_score": 13.01,
-      "momentum_trend": 0.28,
-      "recent_commits": 16,
-      "merged_prs_count": 44,
-      "topics": [
-        "combinatorial-optimization",
-        "linear-programming",
-        "operations-research"
-      ],
-      "activity": [
-        84,
-        47,
-        38,
-        16
-      ],
-      "good_first_issues_url": "https://github.com/google/or-tools/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-28T17:20:20Z",
-      "is_hype": false,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v9.15",
-        "published_at": "2026-01-12T15:38:30Z"
-      },
-      "featured": true,
-      "maintenance_score": 1,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "ols",
@@ -428,10 +460,10 @@
       "forks_count": 219,
       "open_issues_count": 118,
       "language": "Odin",
-      "gem_score": 11.51,
-      "momentum_trend": 0.73,
-      "recent_commits": 10,
-      "merged_prs_count": 18,
+      "gem_score": 10.74,
+      "momentum_trend": 0.4,
+      "recent_commits": 6,
+      "merged_prs_count": 17,
       "topics": [
         "language-server",
         "odin",
@@ -440,8 +472,8 @@
       "activity": [
         5,
         26,
-        10,
-        10
+        14,
+        6
       ],
       "good_first_issues_url": "https://github.com/DanielGavin/ols/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
@@ -453,10 +485,46 @@
         "published_at": "2026-12-07T23:42:30Z"
       },
       "featured": false,
-      "maintenance_score": 0,
+      "maintenance_score": 1,
       "bundle_size": null,
       "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
+    },
+    {
+      "name": "everything",
+      "full_name": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "url": "https://github.com/HeyPuter/everything",
+      "stars": 17133,
+      "forks_count": 1661,
+      "open_issues_count": 56,
+      "language": "JavaScript",
+      "gem_score": 10.18,
+      "momentum_trend": 0,
+      "recent_commits": 0,
+      "merged_prs_count": 3,
+      "topics": [
+        "adobe",
+        "office",
+        "photoshop"
+      ],
+      "activity": [
+        6,
+        0,
+        1,
+        0
+      ],
+      "good_first_issues_url": "https://github.com/HeyPuter/everything/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
+      "has_good_first_issues": false,
+      "pushed_at": "2026-12-18T00:54:12Z",
+      "is_hype": false,
+      "license": "MIT",
+      "latest_release": null,
+      "featured": true,
+      "maintenance_score": 23,
+      "bundle_size": null,
+      "is_verified": false,
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "mojo-gpu-puzzles",
@@ -467,9 +535,9 @@
       "forks_count": 398,
       "open_issues_count": 0,
       "language": "Mojo",
-      "gem_score": 10.14,
-      "momentum_trend": 1.29,
-      "recent_commits": 9,
+      "gem_score": 9.49,
+      "momentum_trend": 0.91,
+      "recent_commits": 7,
       "merged_prs_count": 0,
       "topics": [
         "mojo",
@@ -478,21 +546,21 @@
       ],
       "activity": [
         8,
-        6,
         7,
-        9
+        8,
+        7
       ],
       "good_first_issues_url": "https://github.com/modular/mojo-gpu-puzzles/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
       "has_good_first_issues": false,
-      "pushed_at": "2026-12-27T07:43:55Z",
+      "pushed_at": "2026-12-29T14:37:34Z",
       "is_hype": false,
       "license": "NOASSERTION",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 161,
+      "maintenance_score": 162,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "examples",
@@ -510,8 +578,8 @@
       "topics": [],
       "activity": [
         13,
-        3,
-        2,
+        5,
+        0,
         3
       ],
       "good_first_issues_url": "https://github.com/odin-lang/examples/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
@@ -523,46 +591,7 @@
       "maintenance_score": 2,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-29T05:51:20.026Z"
-    },
-    {
-      "name": "warp",
-      "full_name": "NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "url": "https://github.com/NVIDIA/warp",
-      "stars": 8809,
-      "forks_count": 875,
-      "open_issues_count": 514,
-      "language": "Python",
-      "gem_score": 7.57,
-      "momentum_trend": 0.15,
-      "recent_commits": 4,
-      "merged_prs_count": 7,
-      "topics": [
-        "differentiable-programming",
-        "python",
-        "gpu-acceleration"
-      ],
-      "activity": [
-        14,
-        35,
-        30,
-        4
-      ],
-      "good_first_issues_url": "https://github.com/NVIDIA/warp/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22",
-      "has_good_first_issues": false,
-      "pushed_at": "2026-12-22T18:35:53Z",
-      "is_hype": false,
-      "license": "Apache-2.0",
-      "latest_release": {
-        "tag": "v1.20.1",
-        "published_at": "2026-12-12T02:06:08Z"
-      },
-      "featured": true,
-      "maintenance_score": 7,
-      "bundle_size": null,
-      "is_verified": true,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     },
     {
       "name": "odin-http",
@@ -595,10 +624,10 @@
       "license": "MIT",
       "latest_release": null,
       "featured": false,
-      "maintenance_score": 37,
+      "maintenance_score": 38,
       "bundle_size": null,
       "is_verified": false,
-      "first_seen": "2026-12-29T05:51:20.026Z"
+      "first_seen": "2026-12-29T19:35:30.944Z"
     }
   ]
 }
